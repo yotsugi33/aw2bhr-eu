@@ -1,7 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="44" viewBox="0 0 1000 44" role="img" aria-label="Pastel sparkle divider">
-<title>Pastel sparkle divider</title>
-<rect x="1" y="1" width="998" height="42" rx="21" fill="#fcecf5"/>
-<path d="M30 22h390m160 0h390" stroke="#d9c0e6" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 10"/>
-<path transform="translate(420 22) scale(1)" d="M0 -10 C1.5 -3 3 -1.5 10 0 C3 1.5 1.5 3 0 10 C-1.5 3 -3 1.5 -10 0 C-3 -1.5 -1.5 -3 0 -10Z" fill="#c6a9df" opacity="1"/><path transform="translate(500 23) scale(1.6)" d="M0 6 C-14 -3 -8 -13 0 -6 C8 -13 14 -3 0 6Z" fill="#e9a3c5"/><path transform="translate(580 22) scale(1)" d="M0 -10 C1.5 -3 3 -1.5 10 0 C3 1.5 1.5 3 0 10 C-1.5 3 -3 1.5 -10 0 C-3 -1.5 -1.5 -3 0 -10Z" fill="#c6a9df" opacity="1"/>
-<g shape-rendering="crispEdges" fill="#a9dac7"><rect x="455" y="14" width="8" height="8"/><rect x="463" y="22" width="8" height="8"/><rect x="537" y="14" width="8" height="8"/><rect x="529" y="22" width="8" height="8"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="44" viewBox="0 0 1000 44" role="img" aria-label="Aqua sparkle divider">
+<title>Aqua sparkle divider</title><defs><linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><clipPath id="dc"><rect x="2" y="2" width="996" height="40" rx="20"/></clipPath></defs><style>
+@keyframes shimmer{0%{transform:translateX(-180px);opacity:0}15%{opacity:.85}65%{opacity:.85}85%,100%{transform:translateX(1180px);opacity:0}}
+.shine{animation:shimmer 6s ease-in-out infinite;animation-delay:-2.4s}
+@media (prefers-reduced-motion:reduce){.shine{animation:none;opacity:0}}
+</style>
+<rect x="1" y="1" width="998" height="42" rx="21" fill="#e5f6f5"/>
+<path d="M30 22h390m160 0h390" stroke="#85ced1" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 10"/>
+<path transform="translate(420 22) scale(1)" d="M0 -10 C1.5 -3 3 -1.5 10 0 C3 1.5 1.5 3 0 10 C-1.5 3 -3 1.5 -10 0 C-3 -1.5 -1.5 -3 0 -10Z" fill="#3f979d" opacity="1"/><path transform="translate(500 23) scale(1.6)" d="M0 6 C-14 -3 -8 -13 0 -6 C8 -13 14 -3 0 6Z" fill="#f4ad87"/><path transform="translate(580 22) scale(1)" d="M0 -10 C1.5 -3 3 -1.5 10 0 C3 1.5 1.5 3 0 10 C-1.5 3 -3 1.5 -10 0 C-3 -1.5 -1.5 -3 0 -10Z" fill="#3f979d" opacity="1"/>
+<g shape-rendering="crispEdges" fill="#85ced1"><rect x="455" y="14" width="8" height="8"/><rect x="463" y="22" width="8" height="8"/><rect x="537" y="14" width="8" height="8"/><rect x="529" y="22" width="8" height="8"/></g>
+<g clip-path="url(#dc)"><rect class="shine" x="0" y="2" width="160" height="40" fill="url(#shine)" opacity="0"/></g>
 </svg>

@@ -1,15 +1,15 @@
 <p align="center">
-  <img src="docs/img/banner.svg" alt="Pastel banner: an original doll with a blank expression and a tiny pixel tank, titled Advance Wars 2: Black Hole Rising, European AW2P port" width="100%">
+  <img src="docs/img/banner.svg" alt="Aqua banner: an original chibi fan-art drawing of Yotsugi Ononoki, with turquoise twintails, an orange googly-eyed hat, a frilly orange dress and a sideways peace sign, beside a tiny pixel tank, titled Advance Wars 2: Black Hole Rising, European AW2P port" width="100%">
 </p>
 
 # 🌸 Advance Wars 2: Black Hole Rising — European (AW2P) decompilation port
 
 <p align="center">
-  <a href="#building"><img src="https://img.shields.io/static/v1?label=build&amp;message=byte-matching&amp;color=CDEFE4&amp;labelColor=E6D8FF&amp;style=flat-square" alt="build: byte-matching"></a>
-  <a href="#legal"><img src="https://img.shields.io/static/v1?label=ROM&amp;message=not%20included&amp;color=FFD6E8&amp;labelColor=E6D8FF&amp;style=flat-square" alt="ROM: not included"></a>
-  <a href="#progress"><img src="https://img.shields.io/static/v1?label=code%20from%20shared%20source&amp;message=82.72%25&amp;color=D9ECFF&amp;labelColor=E6D8FF&amp;style=flat-square" alt="code from shared source: 82.72%"></a>
-  <a href="#honest-status"><img src="https://img.shields.io/static/v1?label=decompiled%20C&amp;message=0.75%25&amp;color=FFF1C1&amp;labelColor=E6D8FF&amp;style=flat-square" alt="decompiled C: 0.75%"></a>
-  <a href="#us-vs-eu-differences"><img src="https://img.shields.io/static/v1?label=EU%20languages&amp;message=5&amp;color=E6D8FF&amp;labelColor=E6D8FF&amp;style=flat-square" alt="EU languages: 5"></a>
+  <a href="#building"><img src="https://img.shields.io/static/v1?label=build&amp;message=byte-matching&amp;color=85CED1&amp;labelColor=1E5961&amp;style=flat-square" alt="build: byte-matching"></a>
+  <a href="#legal"><img src="https://img.shields.io/static/v1?label=ROM&amp;message=not%20included&amp;color=FFCBB0&amp;labelColor=1E5961&amp;style=flat-square" alt="ROM: not included"></a>
+  <a href="#progress"><img src="https://img.shields.io/static/v1?label=code%20from%20shared%20source&amp;message=82.72%25&amp;color=BFE9E9&amp;labelColor=1E5961&amp;style=flat-square" alt="code from shared source: 82.72%"></a>
+  <a href="#honest-status"><img src="https://img.shields.io/static/v1?label=decompiled%20C&amp;message=0.75%25&amp;color=F4F8F7&amp;labelColor=1E5961&amp;style=flat-square" alt="decompiled C: 0.75%"></a>
+  <a href="#us-vs-eu-differences"><img src="https://img.shields.io/static/v1?label=EU%20languages&amp;message=5&amp;color=A9DEE0&amp;labelColor=1E5961&amp;style=flat-square" alt="EU languages: 5"></a>
 </p>
 
 Hello. I am here to explain a byte-matching port. (・_・)
