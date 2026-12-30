@@ -32,7 +32,11 @@ RomHeaderGameTitle:
 	.ascii "ADVANCEWARS2"
 
 RomHeaderGameCode:
+.ifdef EU
+	.ascii "AW2P"
+.else
 	.ascii "AW2E"
+.endif
 
 RomHeaderMakerCode:
 	.ascii "01"
@@ -53,7 +57,11 @@ RomHeaderSoftwareVersion:
 	.byte 0
 
 RomHeaderChecksum:
+.ifdef EU
+	.byte 0x75
+.else
 	.byte 0x80
+.endif
 
 RomHeaderReserved2:
 	.space 2

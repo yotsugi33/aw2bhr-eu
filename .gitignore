@@ -159,3 +159,12 @@ dkms.conf
 ###################
 
 *.sym
+
+# =========================
+# ROMs & Extracted Assets (NEVER COMMIT)
+# =========================
+baserom*
+*.gba
+build/
+extracted/
+assets/

@@ -4,11 +4,24 @@
 # = PROJECT CONFIG =
 # ==================
 
-BUILD_NAME := aw2bhr
+VERSION ?= US
+
+ifeq ($(VERSION),EU)
+  BUILD_NAME := aw2bhr_eu
+  BUILD_DIR  := build/eu
+  VERSION_CPPFLAGS := -DEU
+  VERSION_ASFLAGS  := --defsym EU=1
+else ifeq ($(VERSION),US)
+  BUILD_NAME := aw2bhr
+  BUILD_DIR  := build/us
+  VERSION_CPPFLAGS := -DUS
+  VERSION_ASFLAGS  := --defsym US=1
+else
+  $(error Unknown VERSION '$(VERSION)'. Use VERSION=US or VERSION=EU)
+endif
 
 SRC_DIR = src
 ASM_DIR = asm
-BUILD_DIR = build
 
 CLEAN_FILES :=
 CLEAN_DIRS  :=
@@ -59,15 +72,24 @@ PERL := perl
 # = BUILD CONFIG =
 # ================
 
-CPPFLAGS := -I $(AGBCC_HOME)/include -iquote include -iquote . -nostdinc -undef
+CPPFLAGS := -I $(AGBCC_HOME)/include -iquote include -iquote . -nostdinc -undef $(VERSION_CPPFLAGS)
 CFLAGS := -g -mthumb-interwork -Wimplicit -Wparentheses -Werror -fhex-asm -ffix-debug-line -fforce-addr -fprologue-bugfix -O2
-ASFLAGS := -mcpu=arm7tdmi -I asm/include -I include
+ASFLAGS := -mcpu=arm7tdmi -I asm/include -I include $(VERSION_ASFLAGS)
 LDFLAGS :=
 
 LDS := $(BUILD_NAME).lds
-C_SRCS := $(shell find $(SRC_DIR) -name *.c)
-ASM_SRCS := $(shell find $(SRC_DIR) -name *.s) $(shell find $(ASM_DIR) -name *.s)
-DATA_SRCS := $(shell find data -name *.s)
+C_SRCS := $(shell find $(SRC_DIR) -maxdepth 1 -name '*.c')
+
+ifeq ($(VERSION),EU)
+  ASM_SRCS := $(shell find $(SRC_DIR) -maxdepth 1 -name '*.s') \
+              asm/code-0808D680.s \
+              $(shell find $(ASM_DIR)/eu -name '*.s')
+  DATA_SRCS := $(shell find data/eu -name '*.s')
+else
+  ASM_SRCS := $(shell find $(SRC_DIR) -maxdepth 1 -name '*.s') \
+              $(shell find $(ASM_DIR) -maxdepth 1 -name '*.s')
+  DATA_SRCS := $(shell find data -maxdepth 1 -name '*.s')
+endif
 
 C_GENERATED :=
 
@@ -110,13 +132,13 @@ syms: $(SYM)
 	@echo "[GEN]	$@"
 	@$(OBJCOPY) --strip-debug -O binary $< $@
 
-CLEAN_FILES += $(ROM)
+CLEAN_FILES += aw2bhr.gba aw2bhr_eu.gba
 
 $(ELF): $(ALL_OBJS) $(LDS)
 	@echo "[ LD]	$@"
-	@cd $(BUILD_DIR) && $(LD) -T ../$(LDS) -Map ../$(MAP) -L../tools/agbcc/lib $(ALL_OBJS:$(BUILD_DIR)/%=%) -lc -lgcc -o ../$@ $(LDFLAGS)
+	@cd $(BUILD_DIR) && $(LD) -T ../../$(LDS) -Map ../../$(MAP) -L../../tools/agbcc/lib $(ALL_OBJS:$(BUILD_DIR)/%=%) -lc -lgcc -o ../../$@ $(LDFLAGS)
 
-CLEAN_FILES += $(ELF) $(MAP)
+CLEAN_FILES += aw2bhr.elf aw2bhr.map aw2bhr_eu.elf aw2bhr_eu.map
 
 # C dependency files
 $(BUILD_DIR)/%.d: %.c
@@ -144,7 +166,7 @@ ifneq (clean,$(MAKECMDGOALS))
   .PRECIOUS: $(BUILD_DIR)/%.d
 endif
 
-CLEAN_DIRS += $(BUILD_DIR)
+CLEAN_DIRS += build
 
 # ===============
 # = Symbol file =
@@ -154,7 +176,7 @@ $(SYM): $(ELF)
 	@echo "[GEN]	$@"
 	@$(OBJDUMP) -t $< | sort -u | grep -E "^0[2389]" | $(PERL) -p -e 's/^(\w{8}) (\w).{6} \S+\t(\w{8}) (\S+)$$/\1 \2 \3 \4/g' > $@
 
-CLEAN_FILES += $(SYM)
+CLEAN_FILES += aw2bhr.sym aw2bhr_eu.sym
 
 # ==============
 # = Make clean =

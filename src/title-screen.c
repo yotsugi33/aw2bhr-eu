@@ -47,6 +47,15 @@ extern u16 Pal_TitleScreenSprites[];
 extern u16 Pal_TitleScreenBg[];
 extern u8 Img_TitleScreenBg[];
 extern u8 Img_0818DA8C[];
+#ifdef EU
+extern u8 gLanguage;
+struct LocalizedGraphicsTable
+{
+    STRUCT_PAD(0x000, 0x500);
+    u8 * titleScreenSprites[5];
+};
+extern const struct LocalizedGraphicsTable gLocalizedGraphicsTable;
+#endif
 
 extern u8 Img_TitleScreenSprites[];
 
@@ -296,7 +305,11 @@ void sub_0806CC4C(void)
 
 void sub_0806CC64(void)
 {
+#ifdef EU
+    Decompress(gLocalizedGraphicsTable.titleScreenSprites[gLanguage], (void *)0x06010000);
+#else
     Decompress(Img_TitleScreenSprites, (void *)0x06010000);
+#endif
 }
 
 // clang-format off
