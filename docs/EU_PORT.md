@@ -85,3 +85,15 @@ Total `.text` grew from `0x8D6DC` (US) to `0x8E1B4` (EU), a net difference of **
 - Default build remains `VERSION=US` (`aw2bhr.gba`, `aw2bhr.lds`, `aw2bhr.sha1`, `baserom.gba`).
 - `make VERSION=EU compare` builds `aw2bhr_eu.gba` using `aw2bhr_eu.lds`, `aw2bhr_eu.sha1`, `baserom_eu.gba`, and `-DEU` / `--defsym EU=1`.
 - Shared C and ASM files (`src/rom-header.s`, `src/crt0.s`, `src/proc.c`, `src/title-screen.c`, `*libgcc.a`, `asm/code-0808D680.s`, plus matched upstream assembly blocks) compile directly into the EU ROM, while unmapped/EU-specific regions use `.incbin "baserom_eu.gba", ...` until decompiled.
+
+---
+
+## 6. Current EU Port Progress (`python3 tools/progress.py`)
+
+- **Code (`.text`, 582,068 B):** **82.72%** (`481,494 B`) built from shared/decompiled source:
+  - Decompiled C (`src/proc.c`, `src/title-screen.c`): `4,344 B` (`0.75%`)
+  - Shared header / `crt0` / `libgcc.a`: `7,404 B` (`1.27%`)
+  - Shared upstream ASM (`asm/code*.s`, 4,211 matched functions): `469,746 B` (`80.70%`)
+  - Remaining EU code incbins: `100,574 B` (`17.28%`, 205 EU-specific gaps)
+- **Full 8 MiB ROM (8,388,608 B):** **5.75%** (`482,194 B`, including `700 B` of C `.rodata`/`.data`) built from shared/decompiled source; **94.25%** (`7,906,414 B`) incbin (mostly graphics, maps, audio, and 5-language text).
+- **Verification:** `make VERSION=EU compare` passes with exact SHA-1 `8f78398a33254ff2ba935b5bccfdcccce661684f`.

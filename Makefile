@@ -82,7 +82,7 @@ C_SRCS := $(shell find $(SRC_DIR) -maxdepth 1 -name '*.c')
 
 ifeq ($(VERSION),EU)
   ASM_SRCS := $(shell find $(SRC_DIR) -maxdepth 1 -name '*.s') \
-              asm/code-0808D680.s \
+              $(shell find $(ASM_DIR) -maxdepth 1 -name '*.s') \
               $(shell find $(ASM_DIR)/eu -name '*.s')
   DATA_SRCS := $(shell find data/eu -name '*.s')
 else

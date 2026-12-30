@@ -4047,6 +4047,9 @@ sub_0801F150: @ 0x0801F150
 	.align 2, 0
 _0801F174: .4byte gUnknown_0200F920
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x01F268, 0x1C @ 0x0801F268 .. 0x0801F284
+.else
 	thumb_func_start sub_0801F178
 sub_0801F178: @ 0x0801F178
 	push {lr}
@@ -4066,6 +4069,7 @@ sub_0801F178: @ 0x0801F178
 	.align 2, 0
 _0801F198: .4byte gUnknown_0848B738
 
+.endif
 	thumb_func_start sub_0801F19C
 sub_0801F19C: @ 0x0801F19C
 	push {r4, r5, r6, lr}
@@ -4357,6 +4361,9 @@ _0801F3C6:
 	bx r0
 	.align 2, 0
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x01F4BC, 0x150 @ 0x0801F4BC .. 0x0801F60C
+.else
 	thumb_func_start sub_0801F3D4
 sub_0801F3D4: @ 0x0801F3D4
 	cmp r0, #0xbb
@@ -4487,6 +4494,7 @@ sub_0801F49C: @ 0x0801F49C
 	.align 2, 0
 _0801F4A0: .4byte gUnknown_081268F8
 
+.endif
 	thumb_func_start sub_0801F4A4
 sub_0801F4A4: @ 0x0801F4A4
 	ldr r1, _0801F4AC @ =gUnknown_030013EC
@@ -9379,6 +9387,9 @@ _08021996:
 _080219A4: .4byte 0x0000417A
 _080219A8: .4byte 0x00001432
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x021B14, 0x30C @ 0x08021B14 .. 0x08021E20
+.else
 	thumb_func_start sub_080219AC
 sub_080219AC: @ 0x080219AC
 	push {r4, r5, r6, r7, lr}
@@ -9730,6 +9741,7 @@ _08021CA8: .4byte 0x0000417A
 _08021CAC: .4byte 0x00001432
 _08021CB0: .4byte gUnknown_08090974
 
+.endif
 	thumb_func_start sub_08021CB4
 sub_08021CB4: @ 0x08021CB4
 	push {r4, r5, r6, lr}
@@ -11377,6 +11389,9 @@ sub_08022A08: @ 0x08022A08
 _08022A2C: .4byte gUnknown_03000559
 _08022A30: .4byte gUnknown_08499B4C
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x022BA0, 0x54 @ 0x08022BA0 .. 0x08022BF4
+.else
 	thumb_func_start sub_08022A34
 sub_08022A34: @ 0x08022A34
 	push {lr}
@@ -11400,6 +11415,7 @@ _08022A60: .4byte gUnknown_08101904
 _08022A64: .4byte gUnknown_08124268
 _08022A68: .4byte 0x06016A40
 
+.endif
 	thumb_func_start sub_08022A6C
 sub_08022A6C: @ 0x08022A6C
 	push {r4, r5, r6, lr}
@@ -12591,6 +12607,9 @@ sub_08023354: @ 0x08023354
 	pop {r0}
 	bx r0
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x0234E8, 0x1B8 @ 0x080234E8 .. 0x080236A0
+.else
 	thumb_func_start sub_08023360
 sub_08023360: @ 0x08023360
 	push {r4, r5, r6, lr}
@@ -12758,6 +12777,7 @@ _0802350C: .4byte 0x0600F800
 _08023510: .4byte gUnknown_03003FC0
 _08023514: .4byte gUnknown_030033EC
 
+.endif
 	thumb_func_start sub_08023518
 sub_08023518: @ 0x08023518
 	push {r4, r5, r6, r7, lr}
@@ -15009,6 +15029,9 @@ sub_080246A8: @ 0x080246A8
 	bx r0
 	.align 2, 0
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x02483C, 0x6C @ 0x0802483C .. 0x080248A8
+.else
 	thumb_func_start sub_080246B4
 sub_080246B4: @ 0x080246B4
 	push {r4, lr}
@@ -15064,6 +15087,7 @@ _08024704:
 	bx r0
 	.align 2, 0
 
+.endif
 	thumb_func_start sub_08024720
 sub_08024720: @ 0x08024720
 	push {r4, r5, r6, lr}
@@ -15325,6 +15349,9 @@ _08024940:
 	pop {r1}
 	bx r1
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x024ACC, 0x54 @ 0x08024ACC .. 0x08024B20
+.else
 	thumb_func_start sub_08024944
 sub_08024944: @ 0x08024944
 	push {lr}
@@ -15359,6 +15386,7 @@ _08024980:
 	pop {r1}
 	bx r1
 
+.endif
 	thumb_func_start sub_08024984
 sub_08024984: @ 0x08024984
 	push {lr}
@@ -20883,6 +20911,9 @@ sub_080272B4: @ 0x080272B4
 	.align 2, 0
 _080272C0: .4byte gUnknown_08499D2C
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x027460, 0x44 @ 0x08027460 .. 0x080274A4
+.else
 	thumb_func_start sub_080272C4
 sub_080272C4: @ 0x080272C4
 	push {r4, lr}
@@ -20915,6 +20946,7 @@ _080272FC: .4byte gUnknown_08112614
 _08027300: .4byte 0x000031CA
 _08027304: .4byte 0x0000FFFF
 
+.endif
 	thumb_func_start sub_08027308
 sub_08027308: @ 0x08027308
 	push {r4, r5, r6, r7, lr}
@@ -21062,6 +21094,9 @@ sub_08027414: @ 0x08027414
 	pop {r0}
 	bx r0
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x0275C4, 0x44 @ 0x080275C4 .. 0x08027608
+.else
 	thumb_func_start sub_08027428
 sub_08027428: @ 0x08027428
 	push {r4, lr}
@@ -21094,6 +21129,7 @@ _08027460: .4byte gUnknown_08112614
 _08027464: .4byte 0x000031CA
 _08027468: .4byte 0x0000FFFF
 
+.endif
 	thumb_func_start sub_0802746C
 sub_0802746C: @ 0x0802746C
 	push {r4, r5, r6, r7, lr}
@@ -21218,6 +21254,9 @@ sub_08027554: @ 0x08027554
 	pop {r0}
 	bx r0
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x0276FC, 0x50 @ 0x080276FC .. 0x0802774C
+.else
 	thumb_func_start sub_08027560
 sub_08027560: @ 0x08027560
 	push {lr}
@@ -21247,6 +21286,7 @@ _08027590: .4byte gUnknown_081121D0
 _08027594: .4byte 0x06013940
 _08027598: .4byte gUnknown_081126E4
 
+.endif
 	thumb_func_start sub_0802759C
 sub_0802759C: @ 0x0802759C
 	push {lr}
@@ -21869,6 +21909,9 @@ _08027A48:
 	bx r0
 	.align 2, 0
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x027C00, 0x118 @ 0x08027C00 .. 0x08027D18
+.else
 	thumb_func_start sub_08027A50
 sub_08027A50: @ 0x08027A50
 	push {r4, r5, r6, lr}
@@ -21999,6 +22042,7 @@ sub_08027B10: @ 0x08027B10
 	.align 2, 0
 _08027B64: .4byte gUnknown_08499E18
 
+.endif
 	thumb_func_start sub_08027B68
 sub_08027B68: @ 0x08027B68
 	push {r4, r5, r6, r7, lr}
@@ -22309,6 +22353,9 @@ _08027DCC: .4byte gSinLut
 _08027DD0: .4byte 0x000001FF
 _08027DD4: .4byte gUnknown_08499E10
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x027F88, 0x3A8 @ 0x08027F88 .. 0x08028330
+.else
 	thumb_func_start sub_08027DD8
 sub_08027DD8: @ 0x08027DD8
 	push {r4, r5, lr}
@@ -22650,6 +22697,7 @@ _08028130: .4byte gUnknown_08499578
 _08028134: .4byte gUnknown_080A12B8
 _08028138: .4byte 0x0000922F
 
+.endif
 	thumb_func_start sub_0802813C
 sub_0802813C: @ 0x0802813C
 	ldr r1, _0802814C @ =gUnknown_08499E38
@@ -27706,6 +27754,9 @@ _0802A82C: .4byte gUnknown_03001FFC
 _0802A830: .4byte gUnknown_03002020
 _0802A834: .4byte gUnknown_03002B28
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x02AA2C, 0x70 @ 0x0802AA2C .. 0x0802AA9C
+.else
 	thumb_func_start sub_0802A838
 sub_0802A838: @ 0x0802A838
 	ldr r2, _0802A850 @ =gUnknown_08108264
@@ -27742,6 +27793,7 @@ _0802A874: .4byte gUnknown_08106A64
 _0802A878: .4byte gUnknown_0849A2C8
 _0802A87C: .4byte 0x000003FF
 
+.endif
 	thumb_func_start sub_0802A880
 sub_0802A880: @ 0x0802A880
 	adds r2, r1, #0
@@ -27794,6 +27846,9 @@ _0802A8D4:
 	.align 2, 0
 _0802A8D8: .4byte gUnknown_08106864
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x02AAF8, 0xDE8 @ 0x0802AAF8 .. 0x0802B8E0
+.else
 	thumb_func_start sub_0802A8DC
 sub_0802A8DC: @ 0x0802A8DC
 	push {r4, r5, r6, r7, lr}
@@ -29460,6 +29515,7 @@ _0802B6BC: .4byte 0x00000361
 _0802B6C0: .4byte gUnknown_0848B688
 _0802B6C4: .4byte gUnknown_08499598
 
+.endif
 	thumb_func_start sub_0802B6C8
 sub_0802B6C8: @ 0x0802B6C8
 	push {r4, lr}
@@ -29729,6 +29785,9 @@ _0802B8BC:
 	bx r0
 	.align 2, 0
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x02BADC, 0x238 @ 0x0802BADC .. 0x0802BD14
+.else
 	thumb_func_start sub_0802B8C4
 sub_0802B8C4: @ 0x0802B8C4
 	push {r4, lr}
@@ -29997,6 +30056,7 @@ _0802BABE:
 	.align 2, 0
 _0802BAF8: .4byte gUnknown_0849A22C
 
+.endif
 	thumb_func_start sub_0802BAFC
 sub_0802BAFC: @ 0x0802BAFC
 	push {r4, r5, r6, r7, lr}
@@ -30632,6 +30692,9 @@ sub_0802BFBC: @ 0x0802BFBC
 	.align 2, 0
 _0802BFCC: .4byte gUnknown_0849A450
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x02C1E8, 0xFC @ 0x0802C1E8 .. 0x0802C2E4
+.else
 	thumb_func_start sub_0802BFD0
 sub_0802BFD0: @ 0x0802BFD0
 	push {r4, r5, r6, r7, lr}
@@ -30748,6 +30811,7 @@ _0802C0C0: .4byte gUnknown_08124FB8
 _0802C0C4: .4byte 0x000031CA
 _0802C0C8: .4byte gUnknown_0849A480
 
+.endif
 	thumb_func_start sub_0802C0CC
 sub_0802C0CC: @ 0x0802C0CC
 	push {lr}
@@ -33275,6 +33339,9 @@ _0802D400: .4byte gUnknown_08489568
 _0802D404: .4byte gUnknown_08499578
 _0802D408: .4byte gUnknown_08499580
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x02D624, 0x40 @ 0x0802D624 .. 0x0802D664
+.else
 	thumb_func_start sub_0802D40C
 sub_0802D40C: @ 0x0802D40C
 	push {lr}
@@ -33315,6 +33382,7 @@ sub_0802D43C: @ 0x0802D43C
 	.align 2, 0
 _0802D448: .4byte 0x00000C9D
 
+.endif
 	thumb_func_start sub_0802D44C
 sub_0802D44C: @ 0x0802D44C
 	push {lr}
@@ -33497,6 +33565,9 @@ sub_0802D5A0: @ 0x0802D5A0
 	pop {r0}
 	bx r0
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x02D7D0, 0x28 @ 0x0802D7D0 .. 0x0802D7F8
+.else
 	thumb_func_start sub_0802D5B8
 sub_0802D5B8: @ 0x0802D5B8
 	push {r4, lr}
@@ -33508,6 +33579,7 @@ sub_0802D5B8: @ 0x0802D5B8
 	pop {r0}
 	bx r0
 
+.endif
 	thumb_func_start sub_0802D5CC
 sub_0802D5CC: @ 0x0802D5CC
 	push {lr}
@@ -33750,6 +33822,9 @@ sub_0802D7B0: @ 0x0802D7B0
 	bx lr
 	.align 2, 0
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x02D9E0, 0x174 @ 0x0802D9E0 .. 0x0802DB54
+.else
 	thumb_func_start sub_0802D7B4
 sub_0802D7B4: @ 0x0802D7B4
 	push {r4, r5, r6, r7, lr}
@@ -33927,6 +34002,7 @@ _0802D90C: .4byte gUnknown_08610A38
 _0802D910: .4byte gUnknown_08090C14
 _0802D914: .4byte gUnknown_08499578
 
+.endif
 	thumb_func_start sub_0802D918
 sub_0802D918: @ 0x0802D918
 	push {lr}
@@ -34262,6 +34338,9 @@ sub_0802DBD0: @ 0x0802DBD0
 	pop {r0}
 	bx r0
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x02DE20, 0x14 @ 0x0802DE20 .. 0x0802DE34
+.else
 	thumb_func_start sub_0802DBE4
 sub_0802DBE4: @ 0x0802DBE4
 	push {lr}
@@ -34274,6 +34353,7 @@ sub_0802DBE4: @ 0x0802DBE4
 	.align 2, 0
 _0802DBF4: .4byte 0x00000C9E
 
+.endif
 	thumb_func_start sub_0802DBF8
 sub_0802DBF8: @ 0x0802DBF8
 	ldr r0, _0802DC18 @ =gUnknown_08499590
@@ -35919,6 +35999,9 @@ _0802E952:
 	.align 2, 0
 _0802E95C: .4byte 0x04000130
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x02EB9C, 0x11C @ 0x0802EB9C .. 0x0802ECB8
+.else
 	thumb_func_start sub_0802E960
 sub_0802E960: @ 0x0802E960
 	push {r4, lr}
@@ -36024,6 +36107,7 @@ _0802EA50: .4byte 0x04000208
 _0802EA54: .4byte sub_0802E920
 _0802EA58: .4byte sub_0802E960
 
+.endif
 	thumb_func_start sub_0802EA5C
 sub_0802EA5C: @ 0x0802EA5C
 	push {r4, lr}
@@ -36389,6 +36473,9 @@ _0802ED34: .4byte gUnknown_03000564
 _0802ED38: .4byte 0x04000128
 _0802ED3C: .4byte gUnknown_03000560
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x02EF9C, 0x2FC @ 0x0802EF9C .. 0x0802F298
+.else
 	thumb_func_start sub_0802ED40
 sub_0802ED40: @ 0x0802ED40
 	push {r4, r5, r6, r7, lr}
@@ -36761,6 +36848,7 @@ _0802F030: .4byte 0x00009ABC
 _0802F034: .4byte 0x00000212
 _0802F038: .4byte gUnknown_0300333C
 
+.endif
 	thumb_func_start sub_0802F03C
 sub_0802F03C: @ 0x0802F03C
 	push {r4, r5, r6, r7, lr}
@@ -38117,6 +38205,9 @@ _0802FA58: .4byte gUnknown_03003128
 _0802FA5C: .4byte gUnknown_02025C18
 _0802FA60: .4byte 0x000003FF
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x02FCC0, 0x38 @ 0x0802FCC0 .. 0x0802FCF8
+.else
 	thumb_func_start sub_0802FA64
 sub_0802FA64: @ 0x0802FA64
 	push {lr}
@@ -38144,6 +38235,7 @@ _0802FA90: .4byte gUnknown_0202575C
 _0802FA94: .4byte gUnknown_0849B018
 _0802FA98: .4byte gUnknown_03003FC0
 
+.endif
 	thumb_func_start sub_0802FA9C
 sub_0802FA9C: @ 0x0802FA9C
 	push {r4, lr}
@@ -38168,6 +38260,9 @@ sub_0802FA9C: @ 0x0802FA9C
 	.align 2, 0
 _0802FAC8: .4byte gUnknown_08090CA0
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x02FD28, 0x56C @ 0x0802FD28 .. 0x08030294
+.else
 	thumb_func_start sub_0802FACC
 sub_0802FACC: @ 0x0802FACC
 	push {r4, r5, r6, r7, lr}
@@ -38884,6 +38979,7 @@ _08030028:
 	bx r0
 	.align 2, 0
 
+.endif
 	thumb_func_start sub_08030038
 sub_08030038: @ 0x08030038
 	push {r4, r5, r6, r7, lr}
@@ -39862,6 +39958,9 @@ _080307D4: .4byte gUnknown_03003F1C
 _080307D8: .4byte gUnknown_030044C4
 _080307DC: .4byte gUnknown_030040AC
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x030A3C, 0x58 @ 0x08030A3C .. 0x08030A94
+.else
 	thumb_func_start sub_080307E0
 sub_080307E0: @ 0x080307E0
 	push {r4, lr}
@@ -39910,6 +40009,7 @@ _08030832:
 	pop {r1}
 	bx r1
 
+.endif
 	thumb_func_start sub_08030838
 sub_08030838: @ 0x08030838
 	push {r4, r5, r6, lr}
@@ -39974,6 +40074,9 @@ _080308A8: .4byte gUnknown_08090CD4
 _080308AC: .4byte 0x00001AAF
 _080308B0: .4byte 0x0000122C
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x030B10, 0x3A0 @ 0x08030B10 .. 0x08030EB0
+.else
 	thumb_func_start sub_080308B4
 sub_080308B4: @ 0x080308B4
 	push {r4, r5, lr}
@@ -40450,6 +40553,7 @@ _08030C42:
 	.align 2, 0
 _08030C50: .4byte 0x00001AAE
 
+.endif
 	thumb_func_start sub_08030C54
 sub_08030C54: @ 0x08030C54
 	push {r4, r5, r6, lr}
@@ -40601,6 +40705,9 @@ _08030D78: .4byte gUnknown_03003FC0
 _08030D7C: .4byte gUnknown_03004008
 _08030D80: .4byte gUnknown_03001FBC
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x030FE0, 0x68 @ 0x08030FE0 .. 0x08031048
+.else
 	thumb_func_start sub_08030D84
 sub_08030D84: @ 0x08030D84
 	push {r4, r5, lr}
@@ -40654,6 +40761,7 @@ _08030DE0: .4byte gUnknown_020256DA
 _08030DE4: .4byte gUnknown_0849B038
 _08030DE8: .4byte gUnknown_020256D4
 
+.endif
 	thumb_func_start sub_08030DEC
 sub_08030DEC: @ 0x08030DEC
 	push {r4, r5, lr}
@@ -41229,6 +41337,9 @@ sub_08031290: @ 0x08031290
 	bx r0
 	.align 2, 0
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x031508, 0x188 @ 0x08031508 .. 0x08031690
+.else
 	thumb_func_start sub_080312AC
 sub_080312AC: @ 0x080312AC
 	push {r4, r5, r6, r7, lr}
@@ -41402,6 +41513,7 @@ _0803140C: .4byte gUnknown_081D3E68
 _08031410: .4byte gUnknown_0849B268
 _08031414: .4byte gUnknown_0849B1A0
 
+.endif
 	thumb_func_start sub_08031418
 sub_08031418: @ 0x08031418
 	push {lr}
@@ -42115,6 +42227,9 @@ _080319A0: .4byte gUnknown_08090D08
 _080319A4: .4byte gUnknown_0849B018
 _080319A8: .4byte gUnknown_0849B060
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x031C24, 0xF0 @ 0x08031C24 .. 0x08031D14
+.else
 	thumb_func_start sub_080319AC
 sub_080319AC: @ 0x080319AC
 	push {r4, lr}
@@ -42232,6 +42347,7 @@ _08031A8E:
 _08031A94: .4byte gUnknown_0300410C
 _08031A98: .4byte gUnknown_030040CC
 
+.endif
 	thumb_func_start sub_08031A9C
 sub_08031A9C: @ 0x08031A9C
 	push {r4, r5, r6, r7, lr}
@@ -42306,6 +42422,9 @@ _08031B24: .4byte gUnknown_02025569
 _08031B28: .4byte gUnknown_0849B018
 _08031B2C: .4byte gUnknown_020280C0
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x031DA8, 0x3C @ 0x08031DA8 .. 0x08031DE4
+.else
 	thumb_func_start sub_08031B30
 sub_08031B30: @ 0x08031B30
 	ldr r0, _08031B48 @ =gUnknown_0849B01C
@@ -42338,6 +42457,7 @@ _08031B62:
 _08031B64: .4byte gUnknown_0300410C
 _08031B68: .4byte gUnknown_030040CC
 
+.endif
 	thumb_func_start sub_08031B6C
 sub_08031B6C: @ 0x08031B6C
 	adds r2, r0, #0
@@ -42354,6 +42474,9 @@ _08031B70:
 	strb r0, [r2]
 	bx lr
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x031DFC, 0x5C @ 0x08031DFC .. 0x08031E58
+.else
 	thumb_func_start sub_08031B84
 sub_08031B84: @ 0x08031B84
 	push {r4, lr}
@@ -42401,6 +42524,7 @@ _08031BD2:
 _08031BD8: .4byte gUnknown_0300410C
 _08031BDC: .4byte gUnknown_030040CC
 
+.endif
 	thumb_func_start sub_08031BE0
 sub_08031BE0: @ 0x08031BE0
 	ldr r1, _08031BEC @ =gUnknown_0849B060
@@ -43036,6 +43160,9 @@ sub_080320AC: @ 0x080320AC
 	.align 2, 0
 _080320C8: .4byte gUnknown_0849B060
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x032344, 0x28 @ 0x08032344 .. 0x0803236C
+.else
 	thumb_func_start sub_080320CC
 sub_080320CC: @ 0x080320CC
 	push {lr}
@@ -43056,6 +43183,7 @@ sub_080320CC: @ 0x080320CC
 _080320EC: .4byte gUnknown_0202575C
 _080320F0: .4byte gUnknown_0849B018
 
+.endif
 	thumb_func_start sub_080320F4
 sub_080320F4: @ 0x080320F4
 	push {lr}
@@ -43561,6 +43689,9 @@ _080324A6:
 	.align 2, 0
 _080324C0: .4byte 0x00003314
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x03273C, 0x1FC @ 0x0803273C .. 0x08032938
+.else
 	thumb_func_start sub_080324C4
 sub_080324C4: @ 0x080324C4
 	push {r4, r5, r6, r7, lr}
@@ -43752,6 +43883,7 @@ _08032672:
 _08032680: .4byte gUnknown_081320AC
 _08032684: .4byte gUnknown_0849B060
 
+.endif
 	thumb_func_start sub_08032688
 sub_08032688: @ 0x08032688
 	push {lr}
@@ -44417,6 +44549,9 @@ _08032BC0: .4byte 0x04000010
 _08032BC4: .4byte gUnknown_03001FF8
 _08032BC8: .4byte sub_08032B84
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x032E7C, 0x190 @ 0x08032E7C .. 0x0803300C
+.else
 	thumb_func_start sub_08032BCC
 sub_08032BCC: @ 0x08032BCC
 	push {r4, r5, r6, r7, lr}
@@ -44582,6 +44717,7 @@ _08032D2C: .4byte gUnknown_0849B060
 _08032D30: .4byte gUnknown_0849B670
 _08032D34: .4byte sub_08032B84
 
+.endif
 	thumb_func_start sub_08032D38
 sub_08032D38: @ 0x08032D38
 	push {lr}
@@ -44615,6 +44751,9 @@ sub_08032D60: @ 0x08032D60
 	.align 2, 0
 _08032D6C: .4byte gUnknown_0849B6B0
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x033044, 0x48 @ 0x08033044 .. 0x0803308C
+.else
 	thumb_func_start sub_08032D70
 sub_08032D70: @ 0x08032D70
 	push {r4, lr}
@@ -44638,6 +44777,7 @@ _08032D94: .4byte gUnknown_081D3C34
 _08032D98: .4byte 0x06015780
 _08032D9C: .4byte gUnknown_0849B6B0
 
+.endif
 	thumb_func_start sub_08032DA0
 sub_08032DA0: @ 0x08032DA0
 	push {r4, r5, r6, r7, lr}
@@ -45105,6 +45245,9 @@ sub_08033174: @ 0x08033174
 	.align 2, 0
 _08033190: .4byte 0x0000FFD0
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x033480, 0xBC @ 0x08033480 .. 0x0803353C
+.else
 	thumb_func_start sub_08033194
 sub_08033194: @ 0x08033194
 	push {r4, r5, r6, lr}
@@ -45176,6 +45319,7 @@ _08033224: .4byte gUnknown_030030A4
 _08033228: .4byte gUnknown_030030DC
 _0803322C: .4byte gUnknown_0849B060
 
+.endif
 	thumb_func_start sub_08033230
 sub_08033230: @ 0x08033230
 	push {r4, r5, r6, r7, lr}
@@ -46141,6 +46285,9 @@ _080339A4: .4byte gUnknown_030024E4
 _080339A8: .4byte gUnknown_030020B8
 _080339AC: .4byte gDispIo
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x033CBC, 0x1AC @ 0x08033CBC .. 0x08033E68
+.else
 	thumb_func_start sub_080339B0
 sub_080339B0: @ 0x080339B0
 	push {r4, r5, lr}
@@ -46288,6 +46435,7 @@ _08033B30: .4byte gUnknown_08616EFC
 _08033B34: .4byte gUnknown_0849BC50
 _08033B38: .4byte gUnknown_0849BC3E
 
+.endif
 	thumb_func_start sub_08033B3C
 sub_08033B3C: @ 0x08033B3C
 	push {r4, r5, r6, r7, lr}
@@ -48166,6 +48314,9 @@ _080349D4:
 _080349DC: .4byte gUnknown_08499598
 _080349E0: .4byte gUnknown_030032D8
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x034D10, 0x60 @ 0x08034D10 .. 0x08034D70
+.else
 	thumb_func_start sub_080349E4
 sub_080349E4: @ 0x080349E4
 	push {r4, lr}
@@ -48209,6 +48360,7 @@ _08034A38: .4byte gUnknown_08499598
 _08034A3C: .4byte 0x06010000
 _08034A40: .4byte gUnknown_030032D8
 
+.endif
 	thumb_func_start sub_08034A44
 sub_08034A44: @ 0x08034A44
 	push {lr}
@@ -48240,6 +48392,9 @@ sub_08034A58: @ 0x08034A58
 	bx r0
 	.align 2, 0
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x034DA8, 0x268 @ 0x08034DA8 .. 0x08035010
+.else
 	thumb_func_start sub_08034A7C
 sub_08034A7C: @ 0x08034A7C
 	push {r4, r5, r6, lr}
@@ -48466,6 +48621,7 @@ _08034C80: .4byte gUnknown_08090E14
 _08034C84: .4byte gpKeySt
 _08034C88: .4byte gUnknown_030032D8
 
+.endif
 	thumb_func_start sub_08034C8C
 sub_08034C8C: @ 0x08034C8C
 	bx lr
@@ -48547,6 +48703,9 @@ _08034D0C:
 _08034D10: .4byte gUnknown_0849F790
 _08034D14: .4byte gUnknown_030032D8
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x03509C, 0x9C @ 0x0803509C .. 0x08035138
+.else
 	thumb_func_start sub_08034D18
 sub_08034D18: @ 0x08034D18
 	push {lr}
@@ -48618,6 +48777,7 @@ _08034DA6:
 	.align 2, 0
 _08034DAC: .4byte gUnknown_030032D8
 
+.endif
 	thumb_func_start sub_08034DB0
 sub_08034DB0: @ 0x08034DB0
 	push {lr}
@@ -48960,6 +49120,9 @@ sub_08035010: @ 0x08035010
 	.align 2, 0
 _0803501C: .4byte gUnknown_0849BB50
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x0353A8, 0x2C @ 0x080353A8 .. 0x080353D4
+.else
 	thumb_func_start sub_08035020
 sub_08035020: @ 0x08035020
 	push {r4, lr}
@@ -48983,6 +49146,7 @@ sub_08035020: @ 0x08035020
 	.align 2, 0
 _08035048: .4byte gUnknown_0849BD20
 
+.endif
 	thumb_func_start sub_0803504C
 sub_0803504C: @ 0x0803504C
 	push {lr}
@@ -49235,6 +49399,9 @@ _08035214:
 _0803521C: .4byte gUnknown_03003FC0
 _08035220: .4byte gUnknown_0849BD38
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x0355AC, 0x90 @ 0x080355AC .. 0x0803563C
+.else
 	thumb_func_start sub_08035224
 sub_08035224: @ 0x08035224
 	push {r4, r5, r6, r7, lr}
@@ -49303,6 +49470,7 @@ _080352A8: .4byte 0x06012E00
 _080352AC: .4byte gUnknown_02027C68
 _080352B0: .4byte gUnknown_08090E40
 
+.endif
 	thumb_func_start sub_080352B4
 sub_080352B4: @ 0x080352B4
 	push {r4, r5, r6, r7, lr}
@@ -49385,6 +49553,9 @@ _08035348: .4byte gUnknown_03004008
 _0803534C: .4byte gUnknown_08499590
 _08035350: .4byte gUnknown_0849BD98
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x0356DC, 0x94 @ 0x080356DC .. 0x08035770
+.else
 	thumb_func_start sub_08035354
 sub_08035354: @ 0x08035354
 	push {r4, r5, r6, r7, lr}
@@ -49456,6 +49627,7 @@ _080353DC: .4byte 0x06012E60
 _080353E0: .4byte gUnknown_02027DE8
 _080353E4: .4byte gUnknown_08090E40
 
+.endif
 	thumb_func_start sub_080353E8
 sub_080353E8: @ 0x080353E8
 	push {r4, r5, r6, r7, lr}
@@ -49715,6 +49887,9 @@ _080355C6:
 	pop {r1}
 	bx r1
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x035954, 0x174 @ 0x08035954 .. 0x08035AC8
+.else
 	thumb_func_start sub_080355CC
 sub_080355CC: @ 0x080355CC
 	push {r4, r5, r6, r7, lr}
@@ -49893,6 +50068,7 @@ _08035734: .4byte 0x0000029A
 _08035738: .4byte gUnknown_0810EA60
 _0803573C: .4byte gUnknown_08499598
 
+.endif
 	thumb_func_start sub_08035740
 sub_08035740: @ 0x08035740
 	push {r4, lr}
@@ -50511,6 +50687,9 @@ _08035BB8: .4byte gUnknown_03001FBC
 _08035BBC: .4byte gUnknown_03001470
 _08035BC0: .4byte gUnknown_08499590
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x035F4C, 0xCC @ 0x08035F4C .. 0x08036018
+.else
 	thumb_func_start sub_08035BC4
 sub_08035BC4: @ 0x08035BC4
 	push {r4, r5, r6, r7, lr}
@@ -50608,6 +50787,7 @@ _08035C84: .4byte gUnknown_03001470
 _08035C88: .4byte 0xFFFFFC00
 _08035C8C: .4byte 0xFFFF0FFF
 
+.endif
 	thumb_func_start sub_08035C90
 sub_08035C90: @ 0x08035C90
 	push {r4, lr}
@@ -52424,6 +52604,9 @@ sub_08036B28: @ 0x08036B28
 	.align 2, 0
 _08036B30: .4byte gUnknown_030043F4
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x036EBC, 0xE0 @ 0x08036EBC .. 0x08036F9C
+.else
 	thumb_func_start sub_08036B34
 sub_08036B34: @ 0x08036B34
 	push {lr}
@@ -52502,6 +52685,7 @@ _08036BFC: .4byte gUnknown_03004078
 _08036C00: .4byte gUnknown_030043F0
 _08036C04: .4byte gUnknown_030033F0
 
+.endif
 	thumb_func_start sub_08036C08
 sub_08036C08: @ 0x08036C08
 	push {lr}
@@ -52531,6 +52715,9 @@ sub_08036C2C: @ 0x08036C2C
 	.align 2, 0
 _08036C48: .4byte gUnknown_08553754
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x036FE0, 0x34 @ 0x08036FE0 .. 0x08037014
+.else
 	thumb_func_start sub_08036C4C
 sub_08036C4C: @ 0x08036C4C
 	push {lr}
@@ -52552,6 +52739,7 @@ _08036C74: .4byte 0x00000E28
 _08036C78: .4byte sub_08036884
 _08036C7C: .4byte sub_080368E8
 
+.endif
 	thumb_func_start sub_08036C80
 sub_08036C80: @ 0x08036C80
 	push {lr}
@@ -52624,6 +52812,9 @@ _08036D10: .4byte gUnknown_02028E41
 _08036D14: .4byte 0x040000D4
 _08036D18: .4byte 0x81020000
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x0370B0, 0xFC @ 0x080370B0 .. 0x080371AC
+.else
 	thumb_func_start AgbMain
 AgbMain: @ 0x08036D1C
 	push {r4, lr}
@@ -52729,6 +52920,7 @@ _08036E08:
 _08036E10: .4byte 0x00012001
 _08036E14: .4byte gUnknown_030040EC
 
+.endif
 	thumb_func_start sub_08036E18
 sub_08036E18: @ 0x08036E18
 	push {lr}
@@ -52839,6 +53031,9 @@ _08036F14: .4byte gUnknown_0809165C
 _08036F18: .4byte sub_080368E8
 _08036F1C: .4byte sub_08036884
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x0372B4, 0x24 @ 0x080372B4 .. 0x080372D8
+.else
 	thumb_func_start sub_08036F20
 sub_08036F20: @ 0x08036F20
 	push {lr}
@@ -52856,6 +53051,7 @@ _08036F38: .4byte gUnknown_02028E40
 _08036F3C: .4byte gUnknown_0200C420
 _08036F40: .4byte gUnknown_0849D34C
 
+.endif
 	thumb_func_start sub_08036F44
 sub_08036F44: @ 0x08036F44
 	push {lr}
@@ -53108,6 +53304,9 @@ _08037144: .4byte gUnknown_08553820
 _08037148: .4byte gUnknown_0855379C
 _0803714C: .4byte gUnknown_0849D3BC
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x0374E4, 0x34 @ 0x080374E4 .. 0x08037518
+.else
 	thumb_func_start sub_08037150
 sub_08037150: @ 0x08037150
 	push {lr}
@@ -53124,6 +53323,7 @@ sub_08037150: @ 0x08037150
 _08037168: .4byte gUnknown_08124478
 _0803716C: .4byte 0x06010000
 
+.endif
 	thumb_func_start sub_08037170
 sub_08037170: @ 0x08037170
 	push {r4, r5, r6, r7, lr}
@@ -53241,6 +53441,8 @@ sub_08037250: @ 0x08037250
 	.align 2, 0
 _08037254: .4byte gUnknown_080D3FE4
 
+.ifdef EU
+.else
 	thumb_func_start sub_08037258
 sub_08037258: @ 0x08037258
 	ldr r0, _0803725C @ =gUnknown_080913BC
@@ -53248,6 +53450,7 @@ sub_08037258: @ 0x08037258
 	.align 2, 0
 _0803725C: .4byte gUnknown_080913BC
 
+.endif
 	thumb_func_start sub_08037260
 sub_08037260: @ 0x08037260
 	push {r4, r5, r6, r7, lr}
@@ -54701,6 +54904,8 @@ sub_08037D64: @ 0x08037D64
 	.align 2, 0
 _08037D7C: .4byte gUnknown_0849D53C
 
+.ifdef EU
+.else
 	thumb_func_start sub_08037D80
 sub_08037D80: @ 0x08037D80
 	adds r1, r0, #0
@@ -54751,6 +54956,7 @@ _08037DC4:
 _08037DC6:
 	bx lr
 
+.endif
 	thumb_func_start sub_08037DC8
 sub_08037DC8: @ 0x08037DC8
 	push {r4, lr}
@@ -56689,6 +56895,9 @@ _08038C8C:
 	bx r1
 	.align 2, 0
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x038FF0, 0xE4 @ 0x08038FF0 .. 0x080390D4
+.else
 	thumb_func_start sub_08038C98
 sub_08038C98: @ 0x08038C98
 	push {r4, r5, r6, r7, lr}
@@ -56793,6 +57002,7 @@ _08038D34:
 _08038D74: .4byte gUnknown_08090F18
 _08038D78: .4byte 0x0000FFFF
 
+.endif
 	thumb_func_start sub_08038D7C
 sub_08038D7C: @ 0x08038D7C
 	push {r4, r5, r6, r7, lr}
@@ -57435,6 +57645,9 @@ sub_08039264: @ 0x08039264
 	.align 2, 0
 _08039278: .4byte sub_08039188
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x0395D4, 0x40 @ 0x080395D4 .. 0x08039614
+.else
 	thumb_func_start sub_0803927C
 sub_0803927C: @ 0x0803927C
 	push {lr}
@@ -57471,6 +57684,7 @@ sub_0803929C: @ 0x0803929C
 	pop {r0}
 	bx r0
 
+.endif
 	thumb_func_start sub_080392BC
 sub_080392BC: @ 0x080392BC
 	push {lr}
@@ -57647,6 +57861,9 @@ _08039410:
 	.align 2, 0
 _08039418: .4byte gUnknown_03001FBC
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x039774, 0x94 @ 0x08039774 .. 0x08039808
+.else
 	thumb_func_start sub_0803941C
 sub_0803941C: @ 0x0803941C
 	push {r4, r5, r6, lr}
@@ -57713,6 +57930,7 @@ _080394A8: .4byte 0xFFFF0FFF
 _080394AC: .4byte 0x0000030A
 _080394B0: .4byte 0xFFFFFC00
 
+.endif
 	thumb_func_start sub_080394B4
 sub_080394B4: @ 0x080394B4
 	push {r4, r5, r6, lr}
@@ -57832,6 +58050,9 @@ _08039574:
 	.align 2, 0
 _08039584: .4byte gUnknown_0849D76C
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x0398DC, 0xA8 @ 0x080398DC .. 0x08039984
+.else
 	thumb_func_start sub_08039588
 sub_08039588: @ 0x08039588
 	push {r4, r5, r6, r7, lr}
@@ -57921,6 +58142,7 @@ _08039620:
 	pop {r0}
 	bx r0
 
+.endif
 	thumb_func_start sub_08039634
 sub_08039634: @ 0x08039634
 	push {r4, r5, lr}
@@ -58518,6 +58740,9 @@ _08039AC0: .4byte 0x000003FF
 _08039AC4: .4byte 0x06010000
 _08039AC8: .4byte gUnknown_080A534C
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x039E1C, 0xB8 @ 0x08039E1C .. 0x08039ED4
+.else
 	thumb_func_start sub_08039ACC
 sub_08039ACC: @ 0x08039ACC
 	push {r4, r5, r6, r7, lr}
@@ -58610,6 +58835,7 @@ _08039B7C: .4byte gUnknown_084A0090
 _08039B80: .4byte gUnknown_030033EC
 _08039B84: .4byte gUnknown_08499598
 
+.endif
 	thumb_func_start sub_08039B88
 sub_08039B88: @ 0x08039B88
 	push {lr}
@@ -59052,6 +59278,9 @@ _08039F0A:
 _08039F10: .4byte gUnknown_08499590
 _08039F14: .4byte 0x000001FF
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x03A264, 0x50 @ 0x0803A264 .. 0x0803A2B4
+.else
 	thumb_func_start sub_08039F18
 sub_08039F18: @ 0x08039F18
 	push {r4, lr}
@@ -59085,6 +59314,7 @@ _08039F4C: .4byte gUnknown_08610A38
 _08039F50: .4byte gUnknown_085D3DD0
 _08039F54: .4byte gUnknown_08499598
 
+.endif
 	thumb_func_start sub_08039F58
 sub_08039F58: @ 0x08039F58
 	push {lr}
@@ -59552,6 +59782,9 @@ sub_0803A2BC: @ 0x0803A2BC
 _0803A330: .4byte gUnknown_08499578
 _0803A334: .4byte gUnknown_085D5ABC
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x03A694, 0xF8 @ 0x0803A694 .. 0x0803A78C
+.else
 	thumb_func_start sub_0803A338
 sub_0803A338: @ 0x0803A338
 	push {r4, r5, lr}
@@ -59644,6 +59877,7 @@ _0803A420: .4byte 0x00008360
 _0803A424: .4byte 0x06010000
 _0803A428: .4byte 0x00000296
 
+.endif
 	thumb_func_start sub_0803A42C
 sub_0803A42C: @ 0x0803A42C
 	push {lr}
@@ -59829,6 +60063,9 @@ sub_0803A59C: @ 0x0803A59C
 _0803A5B0: .4byte gUnknown_0849E240
 _0803A5B4: .4byte gUnknown_0849E280
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x03A918, 0xB8 @ 0x0803A918 .. 0x0803A9D0
+.else
 	thumb_func_start sub_0803A5B8
 sub_0803A5B8: @ 0x0803A5B8
 	push {r4, r5, r6, r7, lr}
@@ -59910,6 +60147,7 @@ _0803A632:
 _0803A654: .4byte gUnknown_08610A38
 _0803A658: .4byte gUnknown_085D5ABC
 
+.endif
 	thumb_func_start sub_0803A65C
 sub_0803A65C: @ 0x0803A65C
 	push {r4, lr}
@@ -60230,6 +60468,9 @@ _0803A8E4: .4byte gUnknown_0849E2C0
 _0803A8E8: .4byte gUnknown_03001FBC
 _0803A8EC: .4byte gUnknown_030033E4
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x03AC64, 0x118 @ 0x0803AC64 .. 0x0803AD7C
+.else
 	thumb_func_start sub_0803A8F0
 sub_0803A8F0: @ 0x0803A8F0
 	push {r4, r5, r6, lr}
@@ -60367,6 +60608,7 @@ _0803A9FC: .4byte gUnknown_0849E280
 _0803AA00: .4byte gUnknown_0849D89C
 _0803AA04: .4byte gUnknown_030033EC
 
+.endif
 	thumb_func_start sub_0803AA08
 sub_0803AA08: @ 0x0803AA08
 	push {r4, r5, r6, lr}
@@ -60450,6 +60692,9 @@ _0803AAB4: .4byte gUnknown_0849E280
 _0803AAB8: .4byte gUnknown_03004100
 _0803AABC: .4byte gUnknown_0849D89C
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x03AE34, 0x7C @ 0x0803AE34 .. 0x0803AEB0
+.else
 	thumb_func_start sub_0803AAC0
 sub_0803AAC0: @ 0x0803AAC0
 	push {r4, r5, r6, lr}
@@ -60512,6 +60757,7 @@ sub_0803AAC0: @ 0x0803AAC0
 _0803AB34: .4byte gUnknown_0849D89C
 _0803AB38: .4byte gUnknown_0849E2F8
 
+.endif
 	thumb_func_start sub_0803AB3C
 sub_0803AB3C: @ 0x0803AB3C
 	push {r4, r5, r6, r7, lr}
@@ -60736,6 +60982,9 @@ sub_0803ACD0: @ 0x0803ACD0
 	.align 2, 0
 _0803ACEC: .4byte gUnknown_0849E600
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x03B064, 0x290 @ 0x0803B064 .. 0x0803B2F4
+.else
 	thumb_func_start sub_0803ACF0
 sub_0803ACF0: @ 0x0803ACF0
 	push {r4, r5, lr}
@@ -61047,6 +61296,7 @@ _0803AF4E:
 	.align 2, 0
 _0803AF58: .4byte gUnknown_0200C420
 
+.endif
 	thumb_func_start sub_0803AF5C
 sub_0803AF5C: @ 0x0803AF5C
 	push {lr}
@@ -69734,6 +69984,9 @@ sub_0803EF44: @ 0x0803EF44
 	.align 2, 0
 _0803EF6C: .4byte gUnknown_0849F7F0
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x03F308, 0x134 @ 0x0803F308 .. 0x0803F43C
+.else
 	thumb_func_start sub_0803EF70
 sub_0803EF70: @ 0x0803EF70
 	push {r4, r5, r6, r7, lr}
@@ -69869,6 +70122,7 @@ _0803F098: .4byte gUnknown_08113F84
 _0803F09C: .4byte gUnknown_08114740
 _0803F0A0: .4byte 0x0000324A
 
+.endif
 	thumb_func_start sub_0803F0A4
 sub_0803F0A4: @ 0x0803F0A4
 	push {r4, r5, r6, r7, lr}
@@ -69958,6 +70212,9 @@ _0803F13A:
 	.align 2, 0
 _0803F13C: .4byte gUnknown_0810AFC8
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x03F4D8, 0x98 @ 0x0803F4D8 .. 0x0803F570
+.else
 	thumb_func_start sub_0803F140
 sub_0803F140: @ 0x0803F140
 	push {r4, r5, r6, r7, lr}
@@ -70026,6 +70283,7 @@ _0803F1CC: .4byte gUnknown_08109564
 _0803F1D0: .4byte gUnknown_08499590
 _0803F1D4: .4byte 0x000031CA
 
+.endif
 	thumb_func_start sub_0803F1D8
 sub_0803F1D8: @ 0x0803F1D8
 	push {lr}
@@ -70042,6 +70300,9 @@ sub_0803F1D8: @ 0x0803F1D8
 	bx r0
 	.align 2, 0
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x03F58C, 0x88 @ 0x0803F58C .. 0x0803F614
+.else
 	thumb_func_start sub_0803F1F4
 sub_0803F1F4: @ 0x0803F1F4
 	push {r4, r5, r6, lr}
@@ -70104,6 +70365,7 @@ _0803F270: .4byte gUnknown_08499590
 _0803F274: .4byte 0x000031CA
 _0803F278: .4byte 0x000001C3
 
+.endif
 	thumb_func_start sub_0803F27C
 sub_0803F27C: @ 0x0803F27C
 	cmp r0, #1
@@ -70181,6 +70443,9 @@ sub_0803F2D8: @ 0x0803F2D8
 	pop {r0}
 	bx r0
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x03F68C, 0x98 @ 0x0803F68C .. 0x0803F724
+.else
 	thumb_func_start sub_0803F2F4
 sub_0803F2F4: @ 0x0803F2F4
 	push {r4, r5, r6, lr}
@@ -70250,6 +70515,7 @@ sub_0803F374: @ 0x0803F374
 _0803F384: .4byte gUnknown_081169D0
 _0803F388: .4byte 0x06013940
 
+.endif
 	thumb_func_start sub_0803F38C
 sub_0803F38C: @ 0x0803F38C
 	push {r4, r5, lr}
@@ -70314,6 +70580,9 @@ sub_0803F3E4: @ 0x0803F3E4
 	.align 2, 0
 _0803F3FC: .4byte gUnknown_0849F918
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x03F798, 0xC8 @ 0x0803F798 .. 0x0803F860
+.else
 	thumb_func_start sub_0803F400
 sub_0803F400: @ 0x0803F400
 	push {r4, lr}
@@ -70406,6 +70675,7 @@ _0803F4BC: .4byte 0x000001FF
 _0803F4C0: .4byte gUnknown_081171EC
 _0803F4C4: .4byte 0x000051CA
 
+.endif
 	thumb_func_start sub_0803F4C8
 sub_0803F4C8: @ 0x0803F4C8
 	push {r4, lr}
@@ -70476,6 +70746,9 @@ sub_0803F540: @ 0x0803F540
 	.align 2, 0
 _0803F54C: .4byte 0x000001CB
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x03F8E8, 0x78 @ 0x0803F8E8 .. 0x0803F960
+.else
 	thumb_func_start sub_0803F550
 sub_0803F550: @ 0x0803F550
 	push {r4, r5, lr}
@@ -70529,6 +70802,7 @@ _0803F5BC: .4byte gUnknown_081183EC
 _0803F5C0: .4byte 0x000001FF
 _0803F5C4: .4byte 0x000031CA
 
+.endif
 	thumb_func_start sub_0803F5C8
 sub_0803F5C8: @ 0x0803F5C8
 	ldr r1, _0803F5D0 @ =gUnknown_02028360
@@ -70907,6 +71181,9 @@ _0803F8CA:
 	.align 2, 0
 _0803F8DC: .4byte gUnknown_08499598
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x03FC78, 0xB0 @ 0x0803FC78 .. 0x0803FD28
+.else
 	thumb_func_start sub_0803F8E0
 sub_0803F8E0: @ 0x0803F8E0
 	push {lr}
@@ -70997,6 +71274,7 @@ _0803F984: .4byte gUnknown_08091308
 _0803F988: .4byte 0x0000417A
 _0803F98C: .4byte 0x0000234A
 
+.endif
 	thumb_func_start sub_0803F990
 sub_0803F990: @ 0x0803F990
 	push {r4, r5, r6, r7, lr}
@@ -71784,6 +72062,9 @@ sub_0803FF94: @ 0x0803FF94
 	pop {r0}
 	bx r0
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x040338, 0xE8 @ 0x08040338 .. 0x08040420
+.else
 	thumb_func_start sub_0803FFA0
 sub_0803FFA0: @ 0x0803FFA0
 	push {r4, r5, r6, lr}
@@ -71890,6 +72171,7 @@ _0804006A:
 	.align 2, 0
 _08040084: .4byte 0x06013940
 
+.endif
 	thumb_func_start sub_08040088
 sub_08040088: @ 0x08040088
 	push {lr}
@@ -72265,6 +72547,9 @@ _08040374: .4byte 0x00001432
 _08040378: .4byte 0x00000163
 _0804037C: .4byte 0x00000123
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x040718, 0xB0 @ 0x08040718 .. 0x080407C8
+.else
 	thumb_func_start sub_08040380
 sub_08040380: @ 0x08040380
 	push {r4, r5, r6, r7, lr}
@@ -72350,6 +72635,7 @@ _08040424: .4byte 0x0000417A
 _08040428: .4byte 0x00000A22
 _0804042C: .4byte 0x00001432
 
+.endif
 	thumb_func_start sub_08040430
 sub_08040430: @ 0x08040430
 	push {r4, lr}
@@ -72599,6 +72885,9 @@ _0804061A:
 	.align 2, 0
 _08040620: .4byte gUnknown_08499590
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x0409BC, 0x1C @ 0x080409BC .. 0x080409D8
+.else
 	thumb_func_start sub_08040624
 sub_08040624: @ 0x08040624
 	push {r4, lr}
@@ -72615,6 +72904,7 @@ sub_08040624: @ 0x08040624
 	pop {r0}
 	bx r0
 
+.endif
 	thumb_func_start sub_08040640
 sub_08040640: @ 0x08040640
 	push {r4, r5, lr}
@@ -73204,6 +73494,9 @@ sub_08040AFC: @ 0x08040AFC
 	pop {r0}
 	bx r0
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x040EA0, 0xB0 @ 0x08040EA0 .. 0x08040F50
+.else
 	thumb_func_start sub_08040B08
 sub_08040B08: @ 0x08040B08
 	push {r4, r5, r6, r7, lr}
@@ -73286,6 +73579,7 @@ _08040BAC: .4byte gUnknown_08121870
 _08040BB0: .4byte 0x000031CA
 _08040BB4: .4byte gSinLut
 
+.endif
 	thumb_func_start sub_08040BB8
 sub_08040BB8: @ 0x08040BB8
 	push {r4, r5, r6, r7, lr}
@@ -73404,6 +73698,9 @@ sub_08040C88: @ 0x08040C88
 	pop {r0}
 	bx r0
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x04103C, 0x260 @ 0x0804103C .. 0x0804129C
+.else
 	thumb_func_start sub_08040CA4
 sub_08040CA4: @ 0x08040CA4
 	push {r4, r5, r6, r7, lr}
@@ -73667,6 +73964,7 @@ _08040E56:
 	.align 2, 0
 _08040EF0: .4byte gSinLut
 
+.endif
 	thumb_func_start sub_08040EF4
 sub_08040EF4: @ 0x08040EF4
 	push {r4, r5, r6, r7, lr}
@@ -73929,6 +74227,9 @@ _0804111C: .4byte 0x000003FF
 _08041120: .4byte 0x06010000
 _08041124: .4byte gUnknown_081213F4
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x0414D0, 0x58 @ 0x080414D0 .. 0x08041528
+.else
 	thumb_func_start sub_08041128
 sub_08041128: @ 0x08041128
 	push {r4, r5, lr}
@@ -73970,6 +74271,7 @@ _08041174: .4byte gUnknown_0849FD6C
 _08041178: .4byte 0x06014940
 _0804117C: .4byte gUnknown_081213F4
 
+.endif
 	thumb_func_start sub_08041180
 sub_08041180: @ 0x08041180
 	push {r4, lr}
@@ -74032,6 +74334,9 @@ sub_080411D0: @ 0x080411D0
 	.align 2, 0
 _080411F8: .4byte gUnknown_0849FE34
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x0415A4, 0x58 @ 0x080415A4 .. 0x080415FC
+.else
 	thumb_func_start sub_080411FC
 sub_080411FC: @ 0x080411FC
 	push {r4, r5, lr}
@@ -74075,6 +74380,7 @@ _0804124C: .4byte 0x0000022A
 _08041250: .4byte gUnknown_0849FE54
 _08041254: .4byte gUnknown_0849FD14
 
+.endif
 	thumb_func_start sub_08041258
 sub_08041258: @ 0x08041258
 	push {lr}
@@ -78777,6 +79083,9 @@ _08043658:
 _0804365A:
 	bx lr
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x043A00, 0x2B4 @ 0x08043A00 .. 0x08043CB4
+.else
 	thumb_func_start sub_0804365C
 sub_0804365C: @ 0x0804365C
 	push {r4, r5, r6, lr}
@@ -79041,6 +79350,7 @@ _0804388C: .4byte gUnknown_08499598
 _08043890: .4byte gUnknown_081259CC
 _08043894: .4byte 0x06010840
 
+.endif
 	thumb_func_start sub_08043898
 sub_08043898: @ 0x08043898
 	push {r4, lr}
@@ -79327,6 +79637,9 @@ sub_08043AA0: @ 0x08043AA0
 	pop {r0}
 	bx r0
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x043EDC, 0x38 @ 0x08043EDC .. 0x08043F14
+.else
 	thumb_func_start sub_08043AC0
 sub_08043AC0: @ 0x08043AC0
 	push {r4, r5, r6, lr}
@@ -79356,6 +79669,7 @@ sub_08043AC0: @ 0x08043AC0
 	.align 2, 0
 _08043AF8: .4byte gUnknown_084A0090
 
+.endif
 	thumb_func_start sub_08043AFC
 sub_08043AFC: @ 0x08043AFC
 	push {r4, r5, lr}
@@ -79369,6 +79683,9 @@ sub_08043AFC: @ 0x08043AFC
 	pop {r0}
 	bx r0
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x043F2C, 0x3C @ 0x08043F2C .. 0x08043F68
+.else
 	thumb_func_start sub_08043B14
 sub_08043B14: @ 0x08043B14
 	push {lr}
@@ -79393,6 +79710,7 @@ _08043B38: .4byte gUnknown_084A0090
 _08043B3C: .4byte 0x000003FF
 _08043B40: .4byte 0x06010000
 
+.endif
 	thumb_func_start sub_08043B44
 sub_08043B44: @ 0x08043B44
 	push {lr}
@@ -79460,6 +79778,9 @@ sub_08043BA4: @ 0x08043BA4
 	pop {r0}
 	bx r0
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x043FEC, 0x60 @ 0x08043FEC .. 0x0804404C
+.else
 	thumb_func_start sub_08043BC8
 sub_08043BC8: @ 0x08043BC8
 	push {lr}
@@ -79508,6 +79829,7 @@ _08043C1C: .4byte gUnknown_084A0090
 _08043C20: .4byte 0x000003FF
 _08043C24: .4byte 0x06010000
 
+.endif
 	thumb_func_start sub_08043C28
 sub_08043C28: @ 0x08043C28
 	push {r4, r5, r6, r7, lr}
@@ -79803,6 +80125,9 @@ _08043E38:
 	pop {r0}
 	bx r0
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x044260, 0x18C @ 0x08044260 .. 0x080443EC
+.else
 	thumb_func_start sub_08043E3C
 sub_08043E3C: @ 0x08043E3C
 	push {r4, r5, r6, lr}
@@ -80006,6 +80331,7 @@ sub_08043FA8: @ 0x08043FA8
 	.align 2, 0
 _08043FD4: .4byte gUnknown_084A0090
 
+.endif
 	thumb_func_start sub_08043FD8
 sub_08043FD8: @ 0x08043FD8
 	push {r4, r5, r6, r7, lr}
@@ -80835,6 +81161,9 @@ sub_08044560: @ 0x08044560
 _080445A0: .4byte gUnknown_030033EC
 _080445A4: .4byte gUnknown_08499598
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x0449BC, 0x240 @ 0x080449BC .. 0x08044BFC
+.else
 	thumb_func_start sub_080445A8
 sub_080445A8: @ 0x080445A8
 	push {r4, r5, lr}
@@ -81121,6 +81450,7 @@ _080447DC:
 	bx r0
 	.align 2, 0
 
+.endif
 	thumb_func_start sub_080447EC
 sub_080447EC: @ 0x080447EC
 	push {r4, lr}
@@ -81479,6 +81809,9 @@ sub_08044AA0: @ 0x08044AA0
 	.align 2, 0
 _08044AB4: .4byte gUnknown_084A0858
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x044EC8, 0xF0 @ 0x08044EC8 .. 0x08044FB8
+.else
 	thumb_func_start sub_08044AB8
 sub_08044AB8: @ 0x08044AB8
 	push {r4, r5, lr}
@@ -81592,6 +81925,7 @@ _08044B94: .4byte gUnknown_085D3DD0
 _08044B98: .4byte gUnknown_084A0090
 _08044B9C: .4byte gUnknown_030033EC
 
+.endif
 	thumb_func_start sub_08044BA0
 sub_08044BA0: @ 0x08044BA0
 	cmp r0, #0xe
@@ -83212,6 +83546,9 @@ _080457B2:
 	.align 2, 0
 _080457B8: .4byte gUnknown_084A0A3C
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x045BD4, 0x180 @ 0x08045BD4 .. 0x08045D54
+.endif
 	thumb_func_start sub_080457BC
 sub_080457BC: @ 0x080457BC
 	ldr r0, _080457C8 @ =gUnknown_03002EE4
@@ -84352,6 +84689,9 @@ sub_08045FBC: @ 0x08045FBC
 	bx r0
 	.align 2, 0
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x046560, 0x6B0 @ 0x08046560 .. 0x08046C10
+.else
 	thumb_func_start sub_08045FC8
 sub_08045FC8: @ 0x08045FC8
 	push {r4, lr}
@@ -85116,6 +85456,7 @@ _08046638: .4byte gUnknown_084C3F4C
 _0804663C: .4byte 0x00000963
 _08046640: .4byte gUnknown_084C1430
 
+.endif
 	thumb_func_start sub_08046644
 sub_08046644: @ 0x08046644
 	push {lr}
@@ -85474,6 +85815,9 @@ _080468EA:
 _0804690C: .4byte gUnknown_08499578
 _08046910: .4byte gUnknown_084C211C
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x046EE0, 0x41C @ 0x08046EE0 .. 0x080472FC
+.else
 	thumb_func_start sub_08046914
 sub_08046914: @ 0x08046914
 	push {r4, r5, r6, r7, lr}
@@ -85980,6 +86324,7 @@ _08046D0C:
 _08046D1C: .4byte gUnknown_085D583C
 _08046D20: .4byte gUnknown_084C2112
 
+.endif
 	thumb_func_start sub_08046D24
 sub_08046D24: @ 0x08046D24
 	push {lr}
@@ -86111,6 +86456,9 @@ _08046E3C: .4byte gUnknown_02028DD5
 _08046E40: .4byte gUnknown_02028DD6
 _08046E44: .4byte gUnknown_03001FBC
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x047420, 0x260 @ 0x08047420 .. 0x08047680
+.else
 	thumb_func_start sub_08046E48
 sub_08046E48: @ 0x08046E48
 	push {r4, r5, r6, lr}
@@ -86347,6 +86695,7 @@ _0804705C:
 _08047070: .4byte gUnknown_08499578
 _08047074: .4byte gUnknown_085D583C
 
+.endif
 	thumb_func_start sub_08047078
 sub_08047078: @ 0x08047078
 	push {lr}
@@ -87862,6 +88211,9 @@ sub_08047B98: @ 0x08047B98
 	.align 2, 0
 _08047C00: .4byte gUnknown_08499578
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x04820C, 0x34C @ 0x0804820C .. 0x08048558
+.else
 	thumb_func_start sub_08047C04
 sub_08047C04: @ 0x08047C04
 	push {r4, r5, r6, r7, lr}
@@ -88208,6 +88560,7 @@ _08047EC6:
 _08047F3C: .4byte gUnknown_08499578
 _08047F40: .4byte gUnknown_084C3F38
 
+.endif
 	thumb_func_start sub_08047F44
 sub_08047F44: @ 0x08047F44
 	movs r1, #0x31
@@ -88501,6 +88854,9 @@ _0804814A:
 	.align 2, 0
 _08048154: .4byte gUnknown_02028E18
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x04876C, 0x374 @ 0x0804876C .. 0x08048AE0
+.else
 	thumb_func_start sub_08048158
 sub_08048158: @ 0x08048158
 	push {r4, r5, r6, lr}
@@ -88919,6 +89275,7 @@ _080484C0: .4byte 0x00008208
 _080484C4: .4byte 0x00008209
 _080484C8: .4byte gUnknown_02028DD8
 
+.endif
 	thumb_func_start sub_080484CC
 sub_080484CC: @ 0x080484CC
 	push {r4, r5, r6, r7, lr}
@@ -89115,6 +89472,9 @@ _08048638: .4byte gUnknown_08499578
 _0804863C: .4byte gUnknown_08489530
 _08048640: .4byte gUnknown_084C30F8
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x048C58, 0x218 @ 0x08048C58 .. 0x08048E70
+.else
 	thumb_func_start sub_08048644
 sub_08048644: @ 0x08048644
 	push {r4, r5, r6, r7, lr}
@@ -89353,6 +89713,7 @@ sub_080487B4: @ 0x080487B4
 _08048848: .4byte gUnknown_0849EDB0
 _0804884C: .4byte gUnknown_08610A38
 
+.endif
 	thumb_func_start sub_08048850
 sub_08048850: @ 0x08048850
 	push {r4, r5, r6, r7, lr}
@@ -89550,6 +89911,9 @@ _080489B2:
 _080489C4: .4byte gUnknown_08499578
 _080489C8: .4byte gUnknown_084C30F8
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x048FEC, 0x454 @ 0x08048FEC .. 0x08049440
+.else
 	thumb_func_start sub_080489CC
 sub_080489CC: @ 0x080489CC
 	push {r4, r5, r6, r7, lr}
@@ -90002,6 +90366,7 @@ _08048E00: .4byte gUnknown_03002F18
 _08048E04: .4byte 0x0000FFFE
 _08048E08: .4byte gUnknown_03002B34
 
+.endif
 	thumb_func_start sub_08048E0C
 sub_08048E0C: @ 0x08048E0C
 	push {r4, r5, r6, lr}
@@ -91492,6 +91857,9 @@ _080499E4:
 	.align 2, 0
 _080499F4: .4byte gUnknown_0849957C
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x04A02C, 0x11C @ 0x0804A02C .. 0x0804A148
+.else
 	thumb_func_start sub_080499F8
 sub_080499F8: @ 0x080499F8
 	push {r4, r5, lr}
@@ -91613,6 +91981,7 @@ _08049B08: .4byte 0x00008CA3
 _08049B0C: .4byte gUnknown_0848B6BE
 _08049B10: .4byte 0x00008CA7
 
+.endif
 	thumb_func_start sub_08049B14
 sub_08049B14: @ 0x08049B14
 	push {lr}
@@ -91765,6 +92134,9 @@ sub_08049BEC: @ 0x08049BEC
 _08049C30: .4byte gUnknown_02028E3D
 _08049C34: .4byte gUnknown_084C3240
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x04A26C, 0x1C0 @ 0x0804A26C .. 0x0804A42C
+.else
 	thumb_func_start sub_08049C38
 sub_08049C38: @ 0x08049C38
 	push {r4, r5, r6, r7, lr}
@@ -91977,6 +92349,7 @@ _08049DD8: .4byte gUnknown_02028E3D
 _08049DDC: .4byte gUnknown_0200FC50
 _08049DE0: .4byte gUnknown_081268B8
 
+.endif
 	thumb_func_start sub_08049DE4
 sub_08049DE4: @ 0x08049DE4
 	push {r4, r5, lr}
@@ -92144,6 +92517,9 @@ sub_08049F08: @ 0x08049F08
 _08049F1C: .4byte gUnknown_084C3240
 _08049F20: .4byte gUnknown_084C327C
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x04A56C, 0xC4 @ 0x0804A56C .. 0x0804A630
+.else
 	thumb_func_start sub_08049F24
 sub_08049F24: @ 0x08049F24
 	push {r4, r5, r6, r7, lr}
@@ -92245,6 +92621,7 @@ sub_08049FD4: @ 0x08049FD4
 	.align 2, 0
 _08049FF0: .4byte gUnknown_02028E40
 
+.endif
 	thumb_func_start sub_08049FF4
 sub_08049FF4: @ 0x08049FF4
 	push {lr}
@@ -92292,6 +92669,9 @@ sub_0804A03C: @ 0x0804A03C
 	pop {r0}
 	bx r0
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x04A684, 0x1A0 @ 0x0804A684 .. 0x0804A824
+.else
 	thumb_func_start sub_0804A048
 sub_0804A048: @ 0x0804A048
 	push {lr}
@@ -92432,6 +92812,7 @@ _0804A174:
 	.align 2, 0
 _0804A178: .4byte gUnknown_084C383C
 
+.endif
 	thumb_func_start sub_0804A17C
 sub_0804A17C: @ 0x0804A17C
 	ldr r1, _0804A188 @ =gUnknown_02028E41
@@ -92550,6 +92931,9 @@ _0804A24A:
 _0804A258: .4byte gUnknown_08499578
 _0804A25C: .4byte gUnknown_030044E0
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x04A908, 0x3F4 @ 0x0804A908 .. 0x0804ACFC
+.else
 	thumb_func_start sub_0804A260
 sub_0804A260: @ 0x0804A260
 	push {r4, r5, r6, r7, lr}
@@ -92998,6 +93382,7 @@ _0804A640: .4byte gUnknown_0812AD44
 _0804A644: .4byte gUnknown_0812AD50
 _0804A648: .4byte gUnknown_084C3D8C
 
+.endif
 	thumb_func_start sub_0804A64C
 sub_0804A64C: @ 0x0804A64C
 	push {r4, r5, lr}
@@ -93146,6 +93531,9 @@ _0804A758:
 	bx r1
 	.align 2, 0
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x04AE10, 0x39C @ 0x0804AE10 .. 0x0804B1AC
+.else
 	thumb_func_start sub_0804A760
 sub_0804A760: @ 0x0804A760
 	push {r4, r5, r6, r7, lr}
@@ -93630,6 +94018,7 @@ _0804AAE8:
 	.align 2, 0
 _0804AAF4: .4byte gUnknown_0812B21C
 
+.endif
 	thumb_func_start sub_0804AAF8
 sub_0804AAF8: @ 0x0804AAF8
 	push {r4, r5, r6, lr}
@@ -93744,6 +94133,9 @@ _0804ABD2:
 	bx r0
 	.align 2, 0
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x04B290, 0x228 @ 0x0804B290 .. 0x0804B4B8
+.else
 	thumb_func_start sub_0804ABDC
 sub_0804ABDC: @ 0x0804ABDC
 	push {r4, r5, r6, r7, lr}
@@ -94013,6 +94405,7 @@ _0804ADF0: .4byte gUnknown_0812A29C
 _0804ADF4: .4byte 0x00002008
 _0804ADF8: .4byte 0x00003010
 
+.endif
 	thumb_func_start sub_0804ADFC
 sub_0804ADFC: @ 0x0804ADFC
 	push {lr}
@@ -112772,6 +113165,9 @@ sub_080546BC: @ 0x080546BC
 _080546E8: .4byte gUnknown_03004504
 _080546EC: .4byte 0x0000FFFF
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x054DAC, 0x43C @ 0x08054DAC .. 0x080551E8
+.else
 	thumb_func_start sub_080546F0
 sub_080546F0: @ 0x080546F0
 	push {r4, r5, r6, r7, lr}
@@ -113261,6 +113657,7 @@ _08054B08: .4byte 0x01002000
 _08054B0C: .4byte 0x06008000
 _08054B10: .4byte gUnknown_0200FC50
 
+.endif
 	thumb_func_start sub_08054B14
 sub_08054B14: @ 0x08054B14
 	push {r4, lr}
@@ -119368,6 +119765,9 @@ _08057ADC: .4byte 0x06005DC0
 _08057AE0: .4byte 0x05000100
 _08057AE4: .4byte gUnknown_085D6A48
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x0581BC, 0x108 @ 0x080581BC .. 0x080582C4
+.else
 	thumb_func_start sub_08057AE8
 sub_08057AE8: @ 0x08057AE8
 	push {r4, r5, r6, r7, lr}
@@ -119466,6 +119866,7 @@ _08057BC0: .4byte gUnknown_081361AC
 _08057BC4: .4byte gUnknown_030005E8
 _08057BC8: .4byte gUnknown_08499578
 
+.endif
 	thumb_func_start sub_08057BCC
 sub_08057BCC: @ 0x08057BCC
 	ldr r1, _08057BD8 @ =gUnknown_030005E8
@@ -145254,6 +145655,9 @@ _080645A0: .4byte gUnknown_0816E0BC
 _080645A4: .4byte 0x000001FF
 _080645A8: .4byte gUnknown_08239F84
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x064CA4, 0xA0 @ 0x08064CA4 .. 0x08064D44
+.else
 	thumb_func_start sub_080645AC
 sub_080645AC: @ 0x080645AC
 	push {r4, r5, r6, lr}
@@ -145332,6 +145736,7 @@ _08064642:
 	bx r0
 	.align 2, 0
 
+.endif
 	thumb_func_start sub_0806464C
 sub_0806464C: @ 0x0806464C
 	ldr r0, _0806465C @ =gUnknown_08580934
@@ -145454,6 +145859,9 @@ _0806472C: .4byte gUnknown_08580948
 _08064730: .4byte gUnknown_08580934
 _08064734: .4byte gUnknown_03001FBC
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x064E30, 0x3C @ 0x08064E30 .. 0x08064E6C
+.else
 	thumb_func_start sub_08064738
 sub_08064738: @ 0x08064738
 	push {lr}
@@ -145487,6 +145895,7 @@ _0806474A:
 	.align 2, 0
 _08064770: .4byte 0x000001FF
 
+.endif
 	thumb_func_start sub_08064774
 sub_08064774: @ 0x08064774
 	push {r4, lr}
@@ -145609,6 +146018,9 @@ _080647E8:
 	.align 2, 0
 _08064868: .4byte 0x000001FF
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x064F64, 0x310 @ 0x08064F64 .. 0x08065274
+.else
 	thumb_func_start sub_0806486C
 sub_0806486C: @ 0x0806486C
 	push {r4, r5, r6, r7, lr}
@@ -145984,6 +146396,7 @@ _08064B5C: .4byte gUnknown_085809A4
 _08064B60: .4byte gUnknown_085802AC
 _08064B64: .4byte gUnknown_0200FC50
 
+.endif
 	thumb_func_start sub_08064B68
 sub_08064B68: @ 0x08064B68
 	push {r4, r5, r6, r7, lr}
@@ -146058,6 +146471,9 @@ sub_08064BC8: @ 0x08064BC8
 	.align 2, 0
 _08064BF0: .4byte gUnknown_08580934
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x065300, 0x40 @ 0x08065300 .. 0x08065340
+.else
 	thumb_func_start sub_08064BF4
 sub_08064BF4: @ 0x08064BF4
 	push {r4, lr}
@@ -146090,6 +146506,7 @@ sub_08064BF4: @ 0x08064BF4
 _08064C2C: .4byte gUnknown_08580934
 _08064C30: .4byte 0x000001FF
 
+.endif
 	thumb_func_start sub_08064C34
 sub_08064C34: @ 0x08064C34
 	push {r4, r5, lr}
@@ -146379,6 +146796,9 @@ sub_08064E1C: @ 0x08064E1C
 _08064E54: .4byte gUnknown_08580934
 _08064E58: .4byte 0x000001FF
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x065568, 0x84 @ 0x08065568 .. 0x080655EC
+.else
 	thumb_func_start sub_08064E5C
 sub_08064E5C: @ 0x08064E5C
 	push {r4, r5, r6, r7, lr}
@@ -146443,6 +146863,7 @@ sub_08064E5C: @ 0x08064E5C
 	.align 2, 0
 _08064EDC: .4byte 0x000001FF
 
+.endif
 	thumb_func_start sub_08064EE0
 sub_08064EE0: @ 0x08064EE0
 	ldr r1, _08064EF4 @ =gUnknown_08580934
@@ -146880,6 +147301,9 @@ _0806522C:
 	.align 2, 0
 _08065234: .4byte gUnknown_08580934
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x065944, 0x2EC @ 0x08065944 .. 0x08065C30
+.else
 	thumb_func_start sub_08065238
 sub_08065238: @ 0x08065238
 	push {r4, r5, r6, r7, lr}
@@ -147205,6 +147629,7 @@ _080654DC: .4byte gUnknown_08580BC8
 _080654E0: .4byte 0x000003FF
 _080654E4: .4byte 0x06010000
 
+.endif
 	thumb_func_start sub_080654E8
 sub_080654E8: @ 0x080654E8
 	push {r4, r5, r6, r7, lr}
@@ -147488,6 +147913,9 @@ sub_08065700: @ 0x08065700
 	.align 2, 0
 _0806570C: .4byte gUnknown_08580C7C
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x065E58, 0x3C @ 0x08065E58 .. 0x08065E94
+.else
 	thumb_func_start sub_08065710
 sub_08065710: @ 0x08065710
 	push {lr}
@@ -147518,6 +147946,7 @@ _0806573E:
 _08065744: .4byte gUnknown_08580DD8
 _08065748: .4byte gUnknown_03001FBC
 
+.endif
 	thumb_func_start sub_0806574C
 sub_0806574C: @ 0x0806574C
 	push {r4, r5, r6, lr}
@@ -147833,6 +148262,9 @@ sub_0806598C: @ 0x0806598C
 	bx lr
 	.align 2, 0
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x0660D8, 0x30C @ 0x080660D8 .. 0x080663E4
+.else
 	thumb_func_start sub_08065990
 sub_08065990: @ 0x08065990
 	push {r4, r5, r6, lr}
@@ -148121,6 +148553,7 @@ _08065C90: .4byte gUnknown_08580CC4
 _08065C94: .4byte gUnknown_08580934
 _08065C98: .4byte gpKeySt
 
+.endif
 	thumb_func_start sub_08065C9C
 sub_08065C9C: @ 0x08065C9C
 	push {r4, r5, r6, lr}
@@ -153568,6 +154001,9 @@ _080686D0:
 _080686E0: .4byte 0x000001FF
 _080686E4: .4byte gUnknown_08581208
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x068E30, 0x94 @ 0x08068E30 .. 0x08068EC4
+.else
 	thumb_func_start sub_080686E8
 sub_080686E8: @ 0x080686E8
 	push {r4, r5, r6, r7, lr}
@@ -153632,6 +154068,7 @@ _08068764: .4byte gUnknown_0817DA18
 _08068768: .4byte gUnknown_08610A38
 _0806876C: .4byte gUnknown_085D3DD0
 
+.endif
 	thumb_func_start sub_08068770
 sub_08068770: @ 0x08068770
 	push {r4, r5, r6, r7, lr}
@@ -153713,6 +154150,9 @@ _080687FE:
 _08068808: .4byte gUnknown_08581248
 _0806880C: .4byte gUnknown_0858125C
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x068F64, 0xBC @ 0x08068F64 .. 0x08069020
+.else
 	thumb_func_start sub_08068810
 sub_08068810: @ 0x08068810
 	push {r4, r5, r6, r7, lr}
@@ -153786,6 +154226,7 @@ _0806889C: .4byte gUnknown_0817DA18
 _080688A0: .4byte gUnknown_08610A38
 _080688A4: .4byte gUnknown_085D3DD0
 
+.endif
 	thumb_func_start sub_080688A8
 sub_080688A8: @ 0x080688A8
 	push {r4, lr}
@@ -156818,6 +157259,9 @@ sub_0806A2F8: @ 0x0806A2F8
 	.align 2, 0
 _0806A318: .4byte gUnknown_0202F204
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x06AA94, 0x124 @ 0x0806AA94 .. 0x0806ABB8
+.else
 	thumb_func_start sub_0806A31C
 sub_0806A31C: @ 0x0806A31C
 	push {r4, lr}
@@ -156966,6 +157410,7 @@ _0806A438:
 	.align 2, 0
 _0806A440: .4byte gUnknown_08581108
 
+.endif
 	thumb_func_start sub_0806A444
 sub_0806A444: @ 0x0806A444
 	push {lr}
@@ -157330,6 +157775,9 @@ _0806A6E6:
 	.align 2, 0
 _0806A6EC: .4byte gUnknown_03004008
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x06AE64, 0xC4 @ 0x0806AE64 .. 0x0806AF28
+.else
 	thumb_func_start sub_0806A6F0
 sub_0806A6F0: @ 0x0806A6F0
 	push {r4, r5, r6, lr}
@@ -157420,6 +157868,7 @@ _0806A7A8: .4byte 0x0000029E
 _0806A7AC: .4byte gUnknown_085815D0
 _0806A7B0: .4byte gUnknown_08499590
 
+.endif
 	thumb_func_start sub_0806A7B4
 sub_0806A7B4: @ 0x0806A7B4
 	push {r4, r5, r6, r7, lr}
@@ -157816,6 +158265,9 @@ _0806AAD2:
 	.align 2, 0
 _0806AAD8: .4byte gUnknown_0858168C
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x06B250, 0x48 @ 0x0806B250 .. 0x0806B298
+.else
 	thumb_func_start sub_0806AADC
 sub_0806AADC: @ 0x0806AADC
 	push {r4, r5, lr}
@@ -157851,6 +158303,7 @@ sub_0806AADC: @ 0x0806AADC
 _0806AB1C: .4byte gUnknown_085816F0
 _0806AB20: .4byte 0x06011200
 
+.endif
 	thumb_func_start sub_0806AB24
 sub_0806AB24: @ 0x0806AB24
 	push {r4, r5, lr}
@@ -157913,6 +158366,9 @@ _0806AB84:
 	.align 2, 0
 _0806AB98: .4byte gUnknown_085816B4
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x06B310, 0x238 @ 0x0806B310 .. 0x0806B548
+.else
 	thumb_func_start sub_0806AB9C
 sub_0806AB9C: @ 0x0806AB9C
 	push {r4, r5, r6, r7, lr}
@@ -158197,6 +158653,7 @@ _0806ADC4: .4byte gUnknown_085C77A0
 _0806ADC8: .4byte gUnknown_0202F214
 _0806ADCC: .4byte gUnknown_0858175C
 
+.endif
 	thumb_func_start sub_0806ADD0
 sub_0806ADD0: @ 0x0806ADD0
 	push {lr}
@@ -158630,6 +159087,9 @@ _0806B11A:
 	pop {r0}
 	bx r0
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x06B898, 0x84 @ 0x0806B898 .. 0x0806B91C
+.else
 	thumb_func_start sub_0806B120
 sub_0806B120: @ 0x0806B120
 	push {r4, r5, r6, r7, lr}
@@ -158700,6 +159160,7 @@ _0806B188:
 _0806B1A0: .4byte gUnknown_0200C420
 _0806B1A4: .4byte gUnknown_0816E16C
 
+.endif
 	thumb_func_start sub_0806B1A8
 sub_0806B1A8: @ 0x0806B1A8
 	push {r4, r5, r6, r7, lr}
@@ -159325,6 +159786,9 @@ sub_0806B6FC: @ 0x0806B6FC
 	bx r0
 	.align 2, 0
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x06BE7C, 0x138 @ 0x0806BE7C .. 0x0806BFB4
+.else
 	thumb_func_start sub_0806B708
 sub_0806B708: @ 0x0806B708
 	push {r4, r5, r6, lr}
@@ -159447,6 +159911,7 @@ _0806B81C: .4byte gUnknown_03002B6C
 _0806B820: .4byte gUnknown_030030B4
 _0806B824: .4byte gUnknown_0858193C
 
+.endif
 	thumb_func_start sub_0806B828
 sub_0806B828: @ 0x0806B828
 	push {r4, lr}
@@ -159815,6 +160280,9 @@ _0806BAFC: .4byte gUnknown_03002B4C
 _0806BB00: .4byte gUnknown_03002B44
 _0806BB04: .4byte gDispIo
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x06C294, 0x214 @ 0x0806C294 .. 0x0806C4A8
+.else
 	thumb_func_start sub_0806BB08
 sub_0806BB08: @ 0x0806BB08
 	push {r4, r5, r6, lr}
@@ -160025,6 +160493,7 @@ _0806BD10: .4byte gUnknown_03001FFC
 _0806BD14: .4byte 0x0000FFE0
 _0806BD18: .4byte 0x0000E0FF
 
+.endif
 	thumb_func_start sub_0806BD1C
 sub_0806BD1C: @ 0x0806BD1C
 	push {r4, lr}
@@ -160252,6 +160721,9 @@ _0806BEC6:
 	.align 2, 0
 _0806BED4: .4byte gUnknown_08581A24
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x06C664, 0x198 @ 0x0806C664 .. 0x0806C7FC
+.else
 	thumb_func_start sub_0806BED8
 sub_0806BED8: @ 0x0806BED8
 	push {r4, r5, r6, lr}
@@ -160422,6 +160894,7 @@ _0806C012:
 	bx r0
 	.align 2, 0
 
+.endif
 	thumb_func_start sub_0806C024
 sub_0806C024: @ 0x0806C024
 	push {r4, lr}
@@ -160682,6 +161155,9 @@ _0806C20C: .4byte gUnknown_081A3D84
 _0806C210: .4byte gUnknown_03004008
 _0806C214: .4byte gPal
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x06C9F0, 0x7C @ 0x0806C9F0 .. 0x0806CA6C
+.else
 	thumb_func_start sub_0806C218
 sub_0806C218: @ 0x0806C218
 	push {r4, r5, lr}
@@ -160734,6 +161210,7 @@ _0806C280: .4byte gUnknown_081A3BD4
 _0806C284: .4byte 0x06011A00
 _0806C288: .4byte gUnknown_0202F2C0
 
+.endif
 	thumb_func_start sub_0806C28C
 sub_0806C28C: @ 0x0806C28C
 	push {r4, r5, r6, r7, lr}
@@ -161042,6 +161519,9 @@ _0806C520: .4byte 0x06008000
 _0806C524: .4byte gUnknown_081A2854
 _0806C528: .4byte 0x0600F800
 
+.ifdef EU
+	.incbin "baserom_eu.gba", 0x06CD0C, 0x184 @ 0x0806CD0C .. 0x0806CE90
+.else
 	thumb_func_start sub_0806C52C
 sub_0806C52C: @ 0x0806C52C
 	push {r4, r5, r6, lr}
@@ -161170,6 +161650,7 @@ _0806C65C: .4byte 0x0600D800
 _0806C660: .4byte gUnknown_081A2A04
 _0806C664: .4byte 0x06010000
 
+.endif
 	thumb_func_start sub_0806C668
 sub_0806C668: @ 0x0806C668
 	push {r4, lr}

@@ -657,11 +657,11 @@ SECTIONS
 		src/rom-header.o(.text);
 		src/crt0.o(.text);
 
-		asm/eu/code-eu.o(.text);
+		asm/code.o(.text);
 		src/proc.o(.text);
-		asm/eu/code-eu-2.o(.text);
+		asm/code-0801D390.o(.text);
 		src/title-screen.o(.text);
-		asm/eu/code-eu-3.o(.text);
+		asm/code-0806CFC8.o(.text);
 		*libgcc.a:_call_via_rX.o(.text);
 		*libgcc.a:_divsi3.o(.text);
 		*libgcc.a:_dvmd_tls.o(.text);
@@ -691,15 +691,3 @@ SECTIONS
 
 /* Pull in all libgcc.a members present in the EU ROM */
 EXTERN(_call_via_fp __divsi3 __div0 __fixunsdfsi __modsi3 __udivsi3 __umodsi3 __adddf3 __addsf3 __lshrdi3 __muldi3 __negdi2)
-
-/* EU-specific RAM & ROM data symbols referenced by shared C/ASM objects */
-gLanguage = 0x02028E40;
-gLocalizedGraphicsTable = 0x0878E524;
-
-gSinLut = 0x0808FBD8;
-Img_TitleScreenBg = 0x08175DE4;
-Img_0818DA8C = 0x0817C924;
-Pal_TitleScreenBg = 0x0817CFFC;
-Pal_TitleScreenSprites = 0x0817E524;
-ProcScr_MainMenu = 0x08521AA0;
-gUnknown_086173EC = 0x0878EDF4;
