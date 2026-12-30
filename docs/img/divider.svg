@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="44" viewBox="0 0 1000 44" role="img" aria-label="Pastel sparkle divider">
+<title>Pastel sparkle divider</title>
+<rect x="1" y="1" width="998" height="42" rx="21" fill="#fcecf5"/>
+<path d="M30 22h390m160 0h390" stroke="#d9c0e6" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 10"/>
+<path transform="translate(420 22) scale(1)" d="M0 -10 C1.5 -3 3 -1.5 10 0 C3 1.5 1.5 3 0 10 C-1.5 3 -3 1.5 -10 0 C-3 -1.5 -1.5 -3 0 -10Z" fill="#c6a9df" opacity="1"/><path transform="translate(500 23) scale(1.6)" d="M0 6 C-14 -3 -8 -13 0 -6 C8 -13 14 -3 0 6Z" fill="#e9a3c5"/><path transform="translate(580 22) scale(1)" d="M0 -10 C1.5 -3 3 -1.5 10 0 C3 1.5 1.5 3 0 10 C-1.5 3 -3 1.5 -10 0 C-3 -1.5 -1.5 -3 0 -10Z" fill="#c6a9df" opacity="1"/>
+<g shape-rendering="crispEdges" fill="#a9dac7"><rect x="455" y="14" width="8" height="8"/><rect x="463" y="22" width="8" height="8"/><rect x="537" y="14" width="8" height="8"/><rect x="529" y="22" width="8" height="8"/></g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="196" viewBox="0 0 1000 196" role="img" aria-label="EU code: 0.75% C, 1.27% header, crt0 and libgcc, 80.70% shared assembly, 17.28% copied from your ROM">
+<title>EU code breakdown</title>
+<defs><clipPath id="bar"><rect x="30" y="65" width="940" height="38" rx="12"/></clipPath></defs>
+<rect x="1" y="1" width="998" height="194" rx="22" fill="#fffafd" stroke="#e5cfe9" stroke-width="2"/>
+<g font-family="Trebuchet MS, Verdana, Arial, sans-serif" fill="#624b70">
+<text x="30" y="43" font-size="23" font-weight="700">EU code breakdown</text>
+<text x="970" y="43" text-anchor="end" font-size="18">582,068 bytes of .text</text>
+<g clip-path="url(#bar)"><rect x="30.00" y="65" width="7.02" height="38" fill="#e9a5c8"/><rect x="37.02" y="65" width="11.96" height="38" fill="#b7a5e8"/><rect x="48.97" y="65" width="758.61" height="38" fill="#a5d9c4"/><rect x="807.58" y="65" width="162.42" height="38" fill="#f6d69e"/></g>
+<g transform="translate(30 130)"><rect y="0" width="15" height="15" rx="4" fill="#e9a5c8"/><text x="23" y="14" font-size="22" font-weight="700">0.75%</text><text y="43" font-size="17">Decompiled C</text></g><g transform="translate(270 130)"><rect y="0" width="15" height="15" rx="4" fill="#b7a5e8"/><text x="23" y="14" font-size="22" font-weight="700">1.27%</text><text y="43" font-size="17">Header / crt0 / libgcc</text></g><g transform="translate(510 130)"><rect y="0" width="15" height="15" rx="4" fill="#a5d9c4"/><text x="23" y="14" font-size="22" font-weight="700">80.70%</text><text y="43" font-size="17">Shared assembly</text></g><g transform="translate(750 130)"><rect y="0" width="15" height="15" rx="4" fill="#f6d69e"/><text x="23" y="14" font-size="22" font-weight="700">17.28%</text><text y="43" font-size="17">Copied from your ROM</text></g>
+</g>
+</svg>
